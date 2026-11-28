@@ -216,6 +216,10 @@
     {
       "source": "/ar",
       "destination": "/ar/index.html"
+    },
+    {
+      "source": "/apps/privacy-policy/blobbrawl",
+      "destination": "/apps/privacy-policy/blobbrawl/index.html"
     }
   ]
 }
