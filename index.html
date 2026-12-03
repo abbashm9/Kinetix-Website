@@ -1667,14 +1667,9 @@ footer { position: relative; background: #07080B; border-top: 1px solid var(--w-
 
       <div class="outcomes" id="outcomes">
         <div class="outcome reveal">
-          <span class="outcome-client">Shahrayar</span>
-          <span class="outcome-figure">$16 <i aria-hidden="true">to</i> $4.40</span>
-          <p class="outcome-text">Cost per lead from $16 to $4.40.</p>
-        </div>
-        <div class="outcome reveal d1">
           <span class="outcome-client">Al Jadad</span>
           <span class="outcome-figure">124K</span>
-          <p class="outcome-text">A course platform and app for a 124K‑follower psychologist.</p>
+          <p class="outcome-text">A course platform for a 124K‑follower psychologist.</p>
         </div>
       </div>
 
@@ -1683,29 +1678,9 @@ footer { position: relative; background: #07080B; border-top: 1px solid var(--w-
   </section>
 </div>
 
-<!-- ── STUDIO PRODUCTS ── -->
-<section id="about" class="sheet sheet-light">
-  <span class="section-num" aria-hidden="true">03</span>
-  <div class="container">
-    <div class="about-grid">
-
-      <div class="about-head reveal">
-        <span class="label" id="about-label">Studio products</span>
-        <h2 class="section-heading" id="about-title">
-          What we're<br><em>building.</em>
-        </h2>
-        <p id="about-desc">
-          Alongside client work we build our own products. Client projects fund them, and what we learn ships back to you.
-        </p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- ── PROCESS ── -->
 <section id="process" class="sheet sheet-light">
-  <span class="section-num" aria-hidden="true">04</span>
+  <span class="section-num" aria-hidden="true">03</span>
   <div class="container">
     <div class="process-layout">
 
@@ -1763,7 +1738,7 @@ footer { position: relative; background: #07080B; border-top: 1px solid var(--w-
 
 <!-- ── CTA / CONTACT ── -->
 <div id="contact" class="cta-section dark-section sheet sheet-dark">
-  <span class="section-num" aria-hidden="true">05</span>
+  <span class="section-num" aria-hidden="true">04</span>
   <section>
     <div class="container">
       <div class="cta-inner reveal">
@@ -2668,11 +2643,11 @@ function bindCaseFades() {
 
 var workFallback = [
   {
-    kicker: 'Case study: brand, website, platform and app',
+    kicker: 'Case study: brand, website and platform',
     status: 'Ongoing',
     name: 'Al-Jadad Center',
-    scope: ['Brand Identity', 'Website', 'Course platform', 'App'],
-    desc: 'A course platform and app for a 124K-follower psychologist. Kinetix built the brand identity from the ground up, then designed and built the website, course platform and app.',
+    scope: ['Brand Identity', 'Website', 'Course platform'],
+    desc: 'A course platform for a 124K-follower psychologist. Kinetix built the brand identity from the ground up, then designed and built the website and course platform.',
     images: ['/images/work/aljadad-billboard.jpg', '/images/work/aljadad-social.jpg'],
     site: { url: 'https://aljadad.com', label: 'aljadad.com', image: '/images/work/aljadad-site.jpg' },
     href: '/portfolio/aljadad.html',
@@ -2721,7 +2696,7 @@ function hydrate() {
       set('about-label', d.about && d.about.label);
       if (d.about && d.about.headline) setHtml('about-title', esc(d.about.headline) + '<br><em>' + esc(d.about.headline_em) + '</em>');
       set('about-desc', d.about && d.about.desc);
-      if (d.about && d.about.pillars && d.about.pillars.length) {
+      if (d.about && d.about.pillars && d.about.pillars.length && t('pillars-grid')) {
         t('pillars-grid').innerHTML = d.about.pillars.map(function (p, i) {
           return '<div class="pillar">' +
             '<div class="pillar-num">0' + (i + 1) + '</div>' +
@@ -2748,8 +2723,6 @@ function hydrate() {
       // Only render projects that use the case-study schema (kicker + images).
       var wp = d.work && d.work.projects;
       buildWork(wp && wp.length && wp[0].kicker && wp[0].images ? wp : workFallback);
-
-      // Stats band intentionally not rendered — unverified numbers (per Abbas).
 
       // Process
       set('process-label', d.process && d.process.label);

@@ -500,10 +500,6 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
       Services
     </button>
-    <button class="sidebar-link" data-section="stats">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-      Stats
-    </button>
     <button class="sidebar-link" data-section="process">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
       Process
@@ -737,15 +733,6 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
         <div class="editor-card-title">Service Cards</div>
         <div id="services-editor" class="array-editor"></div>
         <button class="add-item-btn" id="add-service-btn" style="margin-top:12px;">+ Add Service</button>
-      </div>
-    </div>
-
-    <!-- ── STATS ── -->
-    <div class="section-panel" id="panel-stats">
-      <div class="editor-card">
-        <div class="editor-card-title">Stats Numbers</div>
-        <div id="stats-editor" class="array-editor"></div>
-        <button class="add-item-btn" id="add-stat-btn" style="margin-top:12px;">+ Add Stat</button>
       </div>
     </div>
 
@@ -1111,9 +1098,6 @@ function populateForms() {
   set('f-services-desc', d.services?.desc);
   renderArrayEditor('services-editor', d.services?.items || [], renderServiceItem);
 
-  // Stats
-  renderArrayEditor('stats-editor', d.stats || [], renderStatItem);
-
   // Process
   set('f-process-label', d.process?.label);
   set('f-process-headline', d.process?.headline);
@@ -1198,18 +1182,6 @@ function renderServiceItem(s, i) {
     <div class="field"><label>Service Name</label><input type="text" data-field="services.${i}.name" value="${esc(s.name)}"></div>
     <div class="field"><label>Description</label><textarea data-field="services.${i}.desc">${esc(s.desc)}</textarea></div>
     <div class="field"><label>Tags (press Enter to add)</label><div class="tags-editor" data-field="services.${i}.tags">${(s.tags||[]).map(t => `<span class="tag-pill">${esc(t)}<button class="tag-remove" data-tag="${esc(t)}">×</button></span>`).join('')}<input class="tag-add-input" placeholder="Add tag..." data-tag-input="services.${i}.tags"></div></div>`;
-}
-
-function renderStatItem(s, i) {
-  return `
-    <div class="array-item-header">
-      <div class="array-item-num">Stat ${i+1}</div>
-      <button class="array-item-remove" data-target="stats" data-index="${i}">Remove</button>
-    </div>
-    <div class="field-row">
-      <div class="field"><label>Value</label><input type="text" data-field="stats.${i}.value" value="${esc(s.value)}"></div>
-      <div class="field"><label>Label</label><input type="text" data-field="stats.${i}.label" value="${esc(s.label)}"></div>
-    </div>`;
 }
 
 function renderStepItem(s, i) {
@@ -1329,14 +1301,6 @@ document.getElementById('add-service-btn').addEventListener('click', () => {
   markDirty();
 });
 
-document.getElementById('add-stat-btn').addEventListener('click', () => {
-  if (!siteContent.stats) siteContent.stats = [];
-  siteContent.stats.push({ value: '0+', label: 'New Stat' });
-  renderArrayEditor('stats-editor', siteContent.stats, renderStatItem);
-  attachArrayListeners();
-  markDirty();
-});
-
 document.getElementById('add-step-btn').addEventListener('click', () => {
   if (!siteContent.process) siteContent.process = {};
   if (!siteContent.process.steps) siteContent.process.steps = [];
@@ -1362,7 +1326,6 @@ function attachArrayListeners() {
       const idx = parseInt(btn.dataset.index);
       if (target === 'pillars') siteContent.about.pillars.splice(idx, 1), renderArrayEditor('pillars-editor', siteContent.about.pillars, renderPillarItem);
       if (target === 'services') siteContent.services.items.splice(idx, 1), renderArrayEditor('services-editor', siteContent.services.items, renderServiceItem);
-      if (target === 'stats') siteContent.stats.splice(idx, 1), renderArrayEditor('stats-editor', siteContent.stats, renderStatItem);
       if (target === 'process') siteContent.process.steps.splice(idx, 1), renderArrayEditor('process-editor', siteContent.process.steps, renderStepItem);
       if (target === 'hero-bars') siteContent.hero.bars.splice(idx, 1), renderHeroBarsEditor(siteContent.hero.bars);
       attachArrayListeners();
@@ -1431,15 +1394,6 @@ function collectFormData() {
     });
   });
 
-  // Stats
-  const stats = [];
-  document.querySelectorAll('#stats-editor .array-item').forEach((item, i) => {
-    stats.push({
-      value: item.querySelector(`[data-field="stats.${i}.value"]`)?.value || '',
-      label: item.querySelector(`[data-field="stats.${i}.label"]`)?.value || ''
-    });
-  });
-
   // Steps
   const steps = [];
   document.querySelectorAll('#process-editor .array-item').forEach((item, i) => {
@@ -1483,7 +1437,6 @@ function collectFormData() {
       desc: g('f-services-desc'),
       items
     },
-    stats,
     process: {
       label: g('f-process-label'),
       headline: g('f-process-headline'),
@@ -1605,7 +1558,7 @@ document.querySelectorAll('.sidebar-link[data-section], .quick-link[data-section
     if (sidebarLink) sidebarLink.classList.add('active');
     const panel = document.getElementById(`panel-${section}`);
     if (panel) panel.classList.add('active');
-    const titles = { overview:'Overview', hero:'Hero', about:'About', services:'Services', stats:'Stats', process:'Process', contact:'Contact', footer:'Footer', articles:'Articles' };
+    const titles = { overview:'Overview', hero:'Hero', about:'About', services:'Services', process:'Process', contact:'Contact', footer:'Footer', articles:'Articles' };
     document.getElementById('topbar-title').textContent = titles[section] || section;
   });
 });

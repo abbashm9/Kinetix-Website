@@ -66,19 +66,17 @@
     "headline": "Proof of",
     "headline_em": "momentum.",
     "desc": "Outcomes, not services.",
-    "logo_wall_label": "Trusted by brands across Kuwait & the region",
     "projects": [
       {
-        "kicker": "Case study: brand, website, platform and app",
+        "kicker": "Case study: brand, website and platform",
         "status": "Ongoing",
         "name": "Al-Jadad Center",
         "scope": [
           "Brand Identity",
           "Website",
-          "Course platform",
-          "App"
+          "Course platform"
         ],
-        "desc": "A course platform and app for a 124K-follower psychologist. Kinetix built the brand identity from the ground up, then designed and built the website, course platform and app.",
+        "desc": "A course platform for a 124K-follower psychologist. Kinetix built the brand identity from the ground up, then designed and built the website and course platform.",
         "images": [
           "/images/work/aljadad-billboard.jpg",
           "/images/work/aljadad-social.jpg"
@@ -109,63 +107,14 @@
         "cta": "Read the case study"
       }
     ],
-    "logos": [
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-1.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-2.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-3.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-4.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-5.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-6.svg"
-      }
-    ],
     "outcomes": [
-      {
-        "client": "Shahrayar",
-        "figure": "$16 to $4.40",
-        "text": "Cost per lead from $16 to $4.40."
-      },
       {
         "client": "Al Jadad",
         "figure": "124K",
-        "text": "A course platform and app for a 124K-follower psychologist."
+        "text": "A course platform for a 124K-follower psychologist."
       }
     ]
   },
-  "stats": [
-    {
-      "value": "50+",
-      "label": "Brands Launched"
-    },
-    {
-      "value": "312%",
-      "label": "Avg. Campaign ROI"
-    },
-    {
-      "value": "2M+",
-      "label": "Impressions Generated"
-    },
-    {
-      "value": "5★",
-      "label": "Client Rating"
-    }
-  ],
   "process": {
     "label": "How We Work",
     "headline": "Precision from",
