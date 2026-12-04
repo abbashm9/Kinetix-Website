@@ -10,7 +10,12 @@
   function done() {
     status.className = 'status ok';
     status.textContent = form.getAttribute('data-ok');
-    if (window.gtag) gtag('event', 'generate_lead', { method: form.getAttribute('data-kind') || 'form' });
+    /* analytics.js is deferred and this script is not, so on the ?sent=1 return path gtag
+       does not exist yet at parse time: wait for load instead of dropping the event. */
+    var fire = function () {
+      if (window.gtag) gtag('event', 'generate_lead', { method: form.getAttribute('data-kind') || 'form', transport_type: 'beacon' });
+    };
+    if (window.gtag) fire(); else window.addEventListener('load', fire);
   }
   if (/[?&]sent=1(&|$)/.test(location.search)) {
     done();

@@ -66,7 +66,6 @@
     "headline": "Proof of",
     "headline_em": "momentum.",
     "desc": "Outcomes, not services.",
-    "logo_wall_label": "Trusted by brands across Kuwait & the region",
     "projects": [
       {
         "kicker": "Case study: brand, website, platform and app",
@@ -109,32 +108,6 @@
         "cta": "Read the case study"
       }
     ],
-    "logos": [
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-1.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-2.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-3.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-4.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-5.svg"
-      },
-      {
-        "name": "Client",
-        "src": "/images/logos/placeholder-6.svg"
-      }
-    ],
     "outcomes": [
       {
         "client": "Shahrayar",
@@ -148,24 +121,6 @@
       }
     ]
   },
-  "stats": [
-    {
-      "value": "50+",
-      "label": "Brands Launched"
-    },
-    {
-      "value": "312%",
-      "label": "Avg. Campaign ROI"
-    },
-    {
-      "value": "2M+",
-      "label": "Impressions Generated"
-    },
-    {
-      "value": "5★",
-      "label": "Client Rating"
-    }
-  ],
   "process": {
     "label": "How We Work",
     "headline": "Precision from",

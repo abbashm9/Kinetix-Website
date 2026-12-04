@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "kinetixkw.com"
+        }
+      ],
+      "destination": "https://www.kinetixkw.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/services/social-media.html",
       "destination": "/",
       "permanent": true
@@ -173,6 +184,16 @@
     {
       "source": "/articles/kinetix-gcc-ad-budget-allocation-v2.pdf",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/#services",
       "permanent": true
     }
   ],
