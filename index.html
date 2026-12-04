@@ -1361,6 +1361,17 @@ footer { position: relative; background: #07080B; border-top: 1px solid var(--w-
 /* Attention swarm owns the hero: retire the orbital shard decoration */
 .swarm-on .orbit, .swarm-on .h3d { display: none; }
 </style>
+<noscript><style>
+/* No JS: the scroll-driven chapter stage cannot switch panels, so stack all three cards. */
+.chapters-stage { position: relative; height: auto; overflow: visible; padding: 12vh 0 10vh; }
+.ch-num, .ch-progress { display: none; }
+.ch-panels { position: relative; z-index: 5; display: grid; gap: 56px; }
+.ch-panel, .ch-panel.on {
+  position: relative; top: auto; bottom: auto; left: auto; transform: none;
+  margin: 0 var(--pad-x); opacity: 1; pointer-events: auto; transition: none;
+}
+.ch-desc { display: block; -webkit-line-clamp: unset; overflow: visible; }
+</style></noscript>
   <script src="/analytics.js" defer></script>
 <script type="application/ld+json">
 {
