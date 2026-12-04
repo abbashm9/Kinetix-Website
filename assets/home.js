@@ -238,6 +238,7 @@ setTimeout(function () {
       if (phase === 0) shapeIdx = 0; /* K condenses next if we're still in chaos */
     }
   };
+  kimg.alt = 'Kinetix mark';
   kimg.src = '/images/brand/k-mark-gradient.png';
 
   var aspect = 1, shapeOffX = 0, shapeOffY = 0, shapeScale = 0.62, shapesOn = true;
@@ -625,18 +626,6 @@ function bindScrollFX() {
     scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom 30%', scrub: true }
   });
 
-  // About statement - word-by-word ink-in
-  var desc = document.getElementById('about-desc');
-  if (desc && !desc.dataset.split) {
-    desc.dataset.split = '1';
-    var words = desc.textContent.trim().split(/\s+/);
-    desc.innerHTML = words.map(function (w) { return '<span class="w">' + w + '</span>'; }).join(' ');
-    gsap.to(desc.querySelectorAll('.w'), {
-      opacity: 1, stagger: 0.045, ease: 'none',
-      scrollTrigger: { trigger: desc, start: 'top 82%', end: 'top 32%', scrub: true }
-    });
-  }
-
   // Process progress line + step activation
   var fill2 = document.getElementById('process-line-fill');
   if (fill2) {
@@ -660,11 +649,11 @@ function bindScrollFX() {
 /* ══ STATIC CONTENT HELPERS ══
    Services chapters and proof cards are static HTML in index.html (no runtime injection). */
 /* Homepage: the three things the studio builds (studio repositioning 2026-11-18). */
-var chapterOrder = ['apps','websites','ai-systems'];
+var chapterOrder = ['websites','brand-sprint','care-plan'];
 var chapterImgs = {
-  'apps': '/images/chapters/web-development.jpg',
-  'websites': '/images/chapters/brand-identity.jpg',
-  'ai-systems': '/images/chapters/ai-automation.jpg'
+  'websites': '/images/chapters/web-development.jpg',
+  'brand-sprint': '/images/chapters/brand-identity.jpg',
+  'care-plan': '/images/chapters/ai-automation.jpg'
 };
 /* Phones get 820px image variants (-m.jpg) - ~80% lighter than the 1920px originals. */
 var smallScreen = window.innerWidth < 860;

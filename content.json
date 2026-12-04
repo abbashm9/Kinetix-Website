@@ -1,83 +1,75 @@
 {
   "hero": {
-    "eyebrow": "Product studio for apps, websites and AI systems",
-    "headline_line1": "We build the products",
-    "headline_line2": "your business",
-    "headline_accent": "runs on.",
-    "subtext": "Apps, multilingual websites and AI systems, designed and shipped by a small studio that uses AI to move faster than an agency.",
+    "eyebrow": "Websites and online stores built to sell",
+    "headline_line1": "We build websites",
+    "headline_line2": "and stores",
+    "headline_accent": "that sell.",
+    "subtext": "A small studio. Fixed quote after a short call, tracking set up from day one, and a build you can check against real numbers. Arabic, English and more.",
     "cta_primary_text": "Start a project",
     "cta_primary_href": "/start",
     "cta_secondary_text": "What we build",
     "cta_secondary_href": "#services"
   },
   "marquee": [
-    "Apps",
-    "Websites and stores",
-    "AI systems",
-    "WhatsApp agents",
-    "Brand identity"
+    "Websites",
+    "Online stores",
+    "Tracking",
+    "Brand Sprint",
+    "Care plan"
   ],
-  "about": {
-    "label": "Studio products",
-    "headline": "What we're",
-    "headline_em": "building.",
-    "desc": "Alongside client work we build our own products. Client projects fund them, and what we learn ships back to you.",
-    "pillars": []
-  },
   "services": {
     "label": "What we build",
     "headline": "What we",
     "headline_em": "build.",
-    "desc": "Designed and shipped by a small studio that uses AI to move faster than an agency.",
+    "desc": "Three things, done properly. Most projects start with the first one.",
     "items": [
       {
-        "slug": "apps",
-        "name": "Apps",
-        "desc": "iOS and Android apps, from first version to launch.",
-        "tags": [
-          "iOS",
-          "Android"
-        ]
-      },
-      {
         "slug": "websites",
-        "name": "Websites and stores",
-        "desc": "Arabic, English and more, with payments, booking and real tracking. Brand identity included when you need one.",
+        "name": "Websites and online stores",
+        "desc": "Built to sell, in Arabic, English and more. Tracking is set up from day one, so you can see where orders and leads come from.",
         "tags": [
-          "Arabic",
-          "English",
-          "Payments",
-          "Booking"
+          "Arabic and English",
+          "Tracking",
+          "Checkout"
         ]
       },
       {
-        "slug": "ai-systems",
-        "name": "AI systems",
-        "desc": "WhatsApp agents and automations that take work off your team.",
+        "slug": "brand-sprint",
+        "name": "Brand Sprint",
+        "desc": "A complete brand identity in one short, fixed-scope sprint: logo system, palette, type and guidelines.",
         "tags": [
-          "WhatsApp agents",
-          "Automations"
+          "Logo system",
+          "Palette",
+          "Guidelines"
+        ]
+      },
+      {
+        "slug": "care-plan",
+        "name": "Care plan",
+        "desc": "Monthly care for a site or store we built: updates, fixes and backups. Only for our own builds.",
+        "tags": [
+          "Updates",
+          "Backups",
+          "Fixes"
         ]
       }
     ]
   },
   "work": {
     "label": "Proof",
-    "headline": "Proof of",
-    "headline_em": "momentum.",
-    "desc": "Outcomes, not services.",
+    "headline": "Two builds you",
+    "headline_em": "can open and check.",
+    "desc": "Real client work.",
     "projects": [
       {
-        "kicker": "Case study: brand, website, platform and app",
-        "status": "Ongoing",
-        "name": "Al-Jadad Center",
+        "kicker": "Case study: course platform",
+        "name": "Al Jadad",
         "scope": [
-          "Brand Identity",
-          "Website",
           "Course platform",
-          "App"
+          "Checkout",
+          "Tracking"
         ],
-        "desc": "A course platform and app for a 124K-follower psychologist. Kinetix built the brand identity from the ground up, then designed and built the website, course platform and app.",
+        "desc": "An Arabic-first site where visitors buy video courses online. Built on WordPress and WooCommerce, with Meta Pixel, Tag Manager and server-side events tracking.",
         "images": [
           "/images/work/aljadad-billboard.jpg",
           "/images/work/aljadad-social.jpg"
@@ -88,10 +80,10 @@
           "image": "/images/work/aljadad-site.jpg"
         },
         "href": "/portfolio/aljadad.html",
-        "cta": "Read the case study"
+        "cta": "See the build"
       },
       {
-        "kicker": "Case study: brand identity",
+        "kicker": "Case study: Brand Sprint",
         "name": "Roselle Loungewear",
         "scope": [
           "Logo & Visual System",
@@ -110,14 +102,14 @@
     ],
     "outcomes": [
       {
-        "client": "Shahrayar",
-        "figure": "$16 to $4.40",
-        "text": "Cost per lead from $16 to $4.40."
+        "client": "Al Jadad",
+        "figure": "Course platform",
+        "text": "An Arabic-first site where visitors buy video courses online. Built on WordPress and WooCommerce, with Meta Pixel, Tag Manager and server-side events tracking."
       },
       {
-        "client": "Al Jadad",
-        "figure": "124K",
-        "text": "A course platform and app for a 124K-follower psychologist."
+        "client": "Roselle Loungewear",
+        "figure": "Brand Sprint",
+        "text": "A bilingual identity for a Kuwaiti loungewear label: logotype, five-petal mark, palette, packaging and retail concepts."
       }
     ]
   },
@@ -126,8 +118,6 @@
     "headline": "Precision from",
     "headline_em": "day one.",
     "desc": "Every project follows the same disciplined process, because great outcomes don't happen by accident.",
-    "timeline": "2–4 Weeks",
-    "timeline_sub": "From briefing to launch-ready",
     "steps": [
       {
         "name": "Discovery & Brief",
@@ -166,12 +156,9 @@
     "instagram": "@kinetixkw"
   },
   "footer": {
-    "tagline": "Product studio for apps, websites and AI systems.",
+    "tagline": "Websites and online stores built to sell. Projects from 750 KD.",
     "copyright": "© 2026 Kinetix. All rights reserved.",
     "social_instagram": "https://instagram.com/kinetixkw",
-    "social_tiktok": "#",
-    "social_linkedin": "#",
-    "social_twitter": "#",
     "location": "Salmiya, Kuwait"
   }
 }

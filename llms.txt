@@ -1,41 +1,36 @@
 # Kinetix
 
-> Kinetix is a product studio for apps, websites and AI systems, based in
-> Kuwait. We design and build iOS and Android apps, multilingual websites and
-> online stores, AI systems such as WhatsApp AI agents, and brand identities
-> for established businesses in Kuwait, Saudi Arabia and the GCC. Projects
-> from 750 KD. Every project gets a fixed quote after a short call.
+> Kinetix is a small studio that builds websites and online stores that sell,
+> with tracking built in. We also build brand identities (Brand Sprint) and
+> look after the sites we build with a care plan. Projects from 750 KD,
+> fixed quote after a short call.
 
 - **Website:** https://www.kinetixkw.com
-- **Arabic:** https://www.kinetixkw.com/ar/
-- **Location:** Kuwait City, Kuwait, serving Kuwait, Saudi Arabia and the GCC
+- **Based in:** Salmiya, Kuwait. Works remotely with clients in other markets.
 - **Languages:** Arabic, English
 - **Start a project:** https://www.kinetixkw.com/start
-- **Freelancers:** https://www.kinetixkw.com/join
 - **Instagram:** @kinetixkw
 
 ## What we build
-- [Apps, websites and stores](https://www.kinetixkw.com/services/web-development.html): iOS and Android apps, from first version to launch. Websites and online stores in Arabic, English and more, with KNET and card payments, booking and real tracking.
-- [AI systems](https://www.kinetixkw.com/services/ai-automation.html): WhatsApp AI agents that answer in Arabic and English, qualify inquiries and book appointments, plus automations that take repetitive work off a team.
-- [Brand identity](https://www.kinetixkw.com/services/brand-identity.html): Logo, bilingual Arabic and English type, color and guidelines, built to carry into the website and app.
+- [Website and online store development](https://www.kinetixkw.com/services/web-development.html): Websites and online stores built to sell, in Arabic, English and more, with tracking from day one.
+- [Brand Sprint](https://www.kinetixkw.com/services/brand-identity.html): A fixed-scope brand identity: logo system, palette, type and guidelines.
+- Care plan: Monthly updates, fixes and backups for sites we built. Described on the web development page.
 
-## Pricing
-- Projects start from 750 KD.
-- Every project gets a fixed quote after a short call: https://www.kinetixkw.com/start
+## What we do not offer
+- Mobile apps, AI systems, chatbots, WhatsApp agents, social media management, ad management or content retainers.
 
 ## Proof
-- Al Jadad: a course platform and app for a 124K-follower psychologist.
+- [Al Jadad course platform](https://www.kinetixkw.com/portfolio/aljadad.html): An Arabic-first online course platform that takes paid orders, with Meta Pixel, Tag Manager and server-side event tracking.
+- [Roselle Loungewear](https://www.kinetixkw.com/portfolio/roselle.html): A bilingual brand identity, packaging and retail concepts for a loungewear label.
 
 ## Guides
-- [How much does a website cost in Kuwait?](https://www.kinetixkw.com/articles/website-cost-kuwait.html): 2026 price guide for websites, online stores and apps.
-- [Website development in Kuwait](https://www.kinetixkw.com/articles/web-design-kuwait-that-converts.html): What makes a website or store actually sell.
-- [AI automation and WhatsApp AI agents](https://www.kinetixkw.com/articles/ai-automation-kuwait-business.html): What a WhatsApp AI agent does and what it takes to build one.
-- [n8n vs agentic AI](https://www.kinetixkw.com/articles/n8n-vs-agentic-ai.html): Workflow automation versus AI agents, and when to use each.
-- [Brand identity for Kuwait businesses](https://www.kinetixkw.com/articles/brand-identity-kuwait.html): What a real brand identity includes.
+- [How much does a website cost in Kuwait? (2026 price guide)](https://www.kinetixkw.com/articles/website-cost-kuwait.html): What drives the price of a website or store, and what to ask for.
+- [Website development: what makes a site actually sell](https://www.kinetixkw.com/articles/web-design-kuwait-that-converts.html): Design, speed and tracking choices that affect sales.
+- [Brand identity: what it really includes](https://www.kinetixkw.com/articles/brand-identity-kuwait.html): The parts of a real brand identity.
+- [n8n vs agentic AI](https://www.kinetixkw.com/articles/n8n-vs-agentic-ai.html): An explainer on two automation approaches. Informational only, not a service we sell.
 
 ## More
-- [Start a project](https://www.kinetixkw.com/start)
-- [About](https://www.kinetixkw.com/about.html)
-- [All guides](https://www.kinetixkw.com/articles/)
 - [Portfolio](https://www.kinetixkw.com/portfolio/)
+- [All articles](https://www.kinetixkw.com/articles/)
+- [About](https://www.kinetixkw.com/about.html)
 - [Sitemap](https://www.kinetixkw.com/sitemap.xml)

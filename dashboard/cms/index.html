@@ -354,6 +354,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 .setup-card{background:var(--lime-dim);border:1px solid var(--lime-border);border-radius:12px;padding:24px;margin-bottom:20px;}
 .setup-card h3{font-family:var(--font-display);font-size:16px;font-weight:700;color:var(--lime);margin-bottom:8px;}
 .setup-card p{font-size:13px;color:var(--white);opacity:0.8;line-height:1.6;}
+.cms-notice{background:rgba(255,255,255,0.04);border:1px solid var(--lime-border);border-left:3px solid var(--lime);border-radius:10px;padding:12px 16px;margin-bottom:16px;font-size:12.5px;line-height:1.6;color:var(--white);opacity:0.9;}
 .repo-badge{font-family:var(--font-mono);font-size:11px;margin-top:10px;color:var(--lime);background:rgba(197,232,138,0.1);padding:4px 12px;border-radius:6px;display:inline-block;}
 
 /* ── Scrollbar ── */
@@ -464,7 +465,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
     <div class="auth-error" id="token-error"></div>
     <button class="auth-btn" id="token-btn">Connect & Open Dashboard →</button>
     <div class="setup-note">
-      Changes are committed to your GitHub repo and go live in ~30 seconds via GitHub Pages.
+      Changes are committed to your GitHub repo. Article edits go live in about 30 seconds.
     </div>
   </div>
 </div>
@@ -551,9 +552,10 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 
     <!-- ── OVERVIEW ── -->
     <div class="section-panel active" id="panel-overview">
+<div class="cms-notice">The homepage is static HTML since Dec 2026. Edits here save to content.json only and do not change the live homepage. Ask Development to apply homepage text changes in index.html. Articles edits still go live.</div>
       <div class="setup-card">
         <h3>✓ Dashboard Connected</h3>
-        <p>You're editing the live Kinetix website. Changes are committed to GitHub and go live in about 30 seconds after saving.</p>
+        <p>Saving commits to GitHub. Article edits go live in about 30 seconds. Homepage sections save to content.json only (see the note above).</p>
         <div class="repo-badge" id="overview-repo">abbashm9/Kinetix-Website</div>
       </div>
       <div class="overview-grid">
@@ -591,6 +593,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 
     <!-- ── HERO ── -->
     <div class="section-panel" id="panel-hero">
+<div class="cms-notice">The homepage is static HTML since Dec 2026. Edits here save to content.json only and do not change the live homepage. Ask Development to apply homepage text changes in index.html. Articles edits still go live.</div>
       <div class="editor-card">
         <div class="editor-card-title">Hero Section <span class="badge">Homepage Top</span></div>
         <div class="field">
@@ -676,6 +679,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 
     <!-- ── ABOUT ── -->
     <div class="section-panel" id="panel-about">
+<div class="cms-notice">The homepage is static HTML since Dec 2026. Edits here save to content.json only and do not change the live homepage. Ask Development to apply homepage text changes in index.html. Articles edits still go live.</div>
       <div class="editor-card">
         <div class="editor-card-title">About / Philosophy Section</div>
         <div class="field-row">
@@ -706,6 +710,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 
     <!-- ── SERVICES ── -->
     <div class="section-panel" id="panel-services">
+<div class="cms-notice">The homepage is static HTML since Dec 2026. Edits here save to content.json only and do not change the live homepage. Ask Development to apply homepage text changes in index.html. Articles edits still go live.</div>
       <div class="editor-card">
         <div class="editor-card-title">Services Section Header</div>
         <div class="field-row">
@@ -738,6 +743,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 
     <!-- ── PROCESS ── -->
     <div class="section-panel" id="panel-process">
+<div class="cms-notice">The homepage is static HTML since Dec 2026. Edits here save to content.json only and do not change the live homepage. Ask Development to apply homepage text changes in index.html. Articles edits still go live.</div>
       <div class="editor-card">
         <div class="editor-card-title">Process Section Header</div>
         <div class="field-row">
@@ -780,6 +786,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 
     <!-- ── CONTACT ── -->
     <div class="section-panel" id="panel-contact">
+<div class="cms-notice">The homepage is static HTML since Dec 2026. Edits here save to content.json only and do not change the live homepage. Ask Development to apply homepage text changes in index.html. Articles edits still go live.</div>
       <div class="editor-card">
         <div class="editor-card-title">Contact Section</div>
         <div class="field">
@@ -826,6 +833,7 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--white);display:
 
     <!-- ── FOOTER ── -->
     <div class="section-panel" id="panel-footer">
+<div class="cms-notice">The homepage is static HTML since Dec 2026. Edits here save to content.json only and do not change the live homepage. Ask Development to apply homepage text changes in index.html. Articles edits still go live.</div>
       <div class="editor-card">
         <div class="editor-card-title">Footer</div>
         <div class="field">
@@ -1356,9 +1364,38 @@ function attachArrayListeners() {
   });
 }
 
+/* cms-merge:start */
+function mergeContent(original, collected) {
+  const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
+  const clone = v => (v === undefined ? undefined : JSON.parse(JSON.stringify(v)));
+  if (!isObj(collected)) return clone(original);
+  const out = isObj(original) ? clone(original) : {};
+  for (const key of Object.keys(collected)) {
+    const val = collected[key];
+    const has = Object.prototype.hasOwnProperty.call(out, key);
+    if (val === undefined) continue;
+    if (val === '' && !has) continue;
+    if (Array.isArray(val)) {
+      if (val.length === 0 && !has) continue;
+      // Arrays come from the form. Object items are merged onto the original item at the
+      // same index so per-item keys the form lacks (e.g. services.items[].slug) survive.
+      // siteContent arrays are spliced alongside the form, so indexes stay aligned.
+      const prev = has && Array.isArray(out[key]) ? out[key] : [];
+      out[key] = val.map((it, i) => (isObj(it) && isObj(prev[i]) ? mergeContent(prev[i], it) : clone(it)));
+    } else if (isObj(val)) {
+      const merged = mergeContent(has && isObj(out[key]) ? out[key] : {}, val);
+      if (has || Object.keys(merged).length) out[key] = merged;
+    } else {
+      out[key] = val;
+    }
+  }
+  return out;
+}
+/* cms-merge:end */
+
 // ── Collect form data → object ──
 function collectFormData() {
-  const g = id => document.getElementById(id)?.value || '';
+  const g = id => { const el = document.getElementById(id); return el ? el.value : undefined; };
   const getTagsFor = (field) => {
     const container = document.querySelector(`.tags-editor[data-field="${field}"]`);
     if (!container) return [];
@@ -1476,7 +1513,7 @@ async function saveAll() {
   btn.disabled = true;
   setStatus('Saving...', 'saving');
 
-  const content = collectFormData();
+  const content = mergeContent(siteContent, collectFormData());
 
   try {
     // Sequential saves to avoid any race conditions
