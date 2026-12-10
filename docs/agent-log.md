@@ -27,4 +27,4 @@
 - Abbas asked (Telegram 2026-11-04) to rethink services as outcomes, not tools. Wrote docs/service-strategy-v2.md (proposal only, no site change). Other PRs #2-#4 still open, no feedback. Rebuild waits on his approval of the outcomes.
 
 ## 2026-12-10: Agent run: homepage outcome copy
-On agent/homepage-en: hero, list and peak copy rewritten around the outcome-led strategy (docs/service-strategy-v2.md). Desktop and mobile passes viewed; reduced-motion pass was still running at commit time. Reel DgsdT4dtrJt not viewable by agent, so no visual restyle done. Other PRs (#2, #3, #4) untouched, still open.
+On agent/homepage-en: hero, list and peak copy rewritten around the outcome-led strategy (docs/service-strategy-v2.md). Desktop and mobile passes viewed; reduced-motion pass viewed afterwards, no problems. Reel DgsdT4dtrJt not viewable by agent, so no visual restyle done. Other PRs (#2, #3, #4) untouched, still open.
