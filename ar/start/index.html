@@ -20,30 +20,62 @@
 <meta name="twitter:description" content="خبرنا شنو تبي نبني لك. مواقع ومتاجر إلكترونية من 750 د.ك، وسعر ثابت بعد مكالمة قصيرة. نرد عليك خلال يوم عمل.">
 <meta name="theme-color" content="#0F1117">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/studio.css">
 <script src="/analytics.js" defer></script>
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/editorial.css">
+<link rel="stylesheet" href="/assets/editorial-pages.css">
+<link rel="stylesheet" href="/assets/editorial-ar.css">
+<script src="/assets/editorial.js" defer></script>
 </head>
 <body>
-<nav class="nav" aria-label="القائمة">
-  <a href="/ar/" class="nav-logo" aria-label="Kinetix الرئيسية"><img src="/images/brand/wordmark-white.png" alt="Kinetix"></a>
-  <div class="nav-links">
-    <a href="/ar/#build">اللي نبنيه</a>
-    <a href="/start" lang="en" hreflang="en">English</a>
-  </div>
-  <a href="/ar/" class="nav-cta">الرئيسية</a>
-</nav>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
 
-<header class="page-head">
-  <div class="wrap">
-    <h1 class="page-title">ابدأ <span>مشروعك</span></h1>
-    <p class="page-sub"><b>المشاريع تبدأ من 750 د.ك.</b> كل مشروع ياخذ سعر ثابت بعد مكالمة قصيرة.</p>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a href="/ar/" class="wm" aria-label="Kinetix الرئيسية">Kinetix</a>
+    <nav class="top-nav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="/ar/#services">اللي نبنيه</a></li>
+        <li><a href="/ar/#work">أعمالنا</a></li>
+        <li><a href="/ar/#process">طريقة الشغل</a></li>
+        <li><a href="/start" lang="en" hreflang="en">English</a></li>
+      </ul>
+    </nav>
+    <a href="/ar/start" class="top-cta-m">ابدأ مشروعك</a>
+    <a href="/ar/start" class="top-cta">ابدأ مشروعك <span aria-hidden="true">←</span></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="افتح القائمة" data-label-open="افتح القائمة" data-label-close="أغلق القائمة">
+      <span class="burger-bars" aria-hidden="true"><i></i><i></i></span>
+    </button>
   </div>
 </header>
 
-<main class="sheet">
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="القائمة" hidden>
+  <nav class="menu-nav" aria-label="قائمة الموقع">
+    <a href="/ar/#services"><span class="mn">01</span><span class="mb"><span class="mt">اللي نبنيه</span><span class="ms">مواقع ومتاجر وهوية تجارية</span></span></a>
+    <a href="/ar/#work"><span class="mn">02</span><span class="mb"><span class="mt">أعمالنا</span><span class="ms">مشاريع مختارة ودراسات حالة</span></span></a>
+    <a href="/ar/#process"><span class="mn">03</span><span class="mb"><span class="mt">طريقة الشغل</span><span class="ms">كيف نشتغل خطوة خطوة</span></span></a>
+    <a href="/start" lang="en" hreflang="en"><span class="mn">04</span><span class="mb"><span class="mt">English</span><span class="ms">النسخة الإنجليزية</span></span></a>
+  </nav>
+  <div class="menu-foot">
+    <a href="/ar/start" class="btn btn-paper">ابدأ مشروعك <span aria-hidden="true">←</span></a>
+    <p>المشاريع تبدأ من 750 د.ك.</p>
+  </div>
+</div>
+
+<main id="main">
+<section class="phead" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="g phead-g">
+      <div style="--c:1/8">
+        <h1 class="ph-h1" id="h1" data-reveal><span class="ln"><span>ابدأ <span class="ac mark">مشروعك</span></span></span></h1>
+        <p class="lead"><b>المشاريع تبدأ من 750 د.ك.</b> كل مشروع ياخذ سعر ثابت بعد مكالمة قصيرة.</p>
+      </div>
+      <figure class="phead-ill" style="--c:8/13"><img src="/assets/illustrations/cta.webp" width="1000" height="535" alt="رسمة يدوية لحرفي متكئ على الطاولة ويشير إلى زر دائري" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+<section class="formsec">
   <div class="wrap">
     <form class="form" action="https://api.web3forms.com/submit" method="POST" data-studio-form data-kind="start_project"
           data-sending="جاري الإرسال…" data-ok="وصلنا طلبك. نرد عليك خلال يوم عمل."
@@ -100,29 +132,44 @@
       </div>
 
       <div class="submit-row">
-        <button type="submit" class="btn">أرسل</button>
+        <button type="submit" class="btn btn-ink">أرسل</button>
         <span class="submit-note">نرد عليك خلال يوم عمل.</span>
       </div>
       <p class="status" role="status" aria-live="polite"></p>
     </form>
-    <p><a href="/portfolio/">شوف شغلنا</a></p>
+    <div class="form-after"><p><a href="/portfolio/">شوف شغلنا</a></p></div>
   </div>
+</section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <div class="foot-brand">
-      <a href="/ar/" aria-label="Kinetix الرئيسية"><img src="/images/brand/wordmark-white.png" alt="Kinetix"></a>
-      <p>مواقع ومتاجر إلكترونية تبيع لك. المشاريع تبدأ من 750 د.ك.</p>
+    <div class="g foot-g">
+      <div class="foot-brand" style="--c:1/6">
+        <p class="foot-tag" id="footer-tagline">مواقع ومتاجر إلكترونية تبيع لك. المشاريع تبدأ من 750 د.ك.</p>
+        <a href="https://instagram.com/kinetixkw" class="ig" id="footer-social-instagram" aria-label="Kinetix على إنستغرام" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span dir="ltr">@kinetixkw</span></a>
+      </div>
+      <nav class="foot-nav" aria-label="روابط" style="--c:7/10">
+        <p class="label">القائمة</p>
+        <ul>
+          <li><a href="/ar/#services">اللي نبنيه</a></li>
+          <li><a href="/ar/#work">أعمالنا</a></li>
+          <li><a href="/ar/#process">طريقة الشغل</a></li>
+          <li><a href="/ar/start">ابدأ مشروعك</a></li>
+          <li><a href="/ar/join">تشتغل فريلانس؟ انضم لنا</a></li>
+          <li><a href="/start" lang="en" hreflang="en">English</a></li>
+        </ul>
+      </nav>
+      <div class="foot-loc" style="--c:10/13">
+        <p class="label">العنوان</p>
+        <p><strong>السالمية، الكويت</strong></p>
+      </div>
     </div>
-    <nav class="foot-links" aria-label="روابط">
-      <a href="/ar/">الرئيسية</a>
-      <a href="/ar/join">مستقل؟ انضم لنا</a>
-      <a href="/start" lang="en" hreflang="en">English</a>
-    </nav>
-    <p class="foot-copy">© 2026 Kinetix. جميع الحقوق محفوظة.</p>
+    <div class="foot-bottom"><span id="footer-copyright">© 2026 Kinetix. جميع الحقوق محفوظة.</span></div>
   </div>
+  <div class="giant" aria-hidden="true">Kinetix</div>
 </footer>
+
 <script src="/assets/studio-form.js"></script>
 </body>
 </html>

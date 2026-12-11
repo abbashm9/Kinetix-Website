@@ -18,31 +18,65 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F1117">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/studio.css">
 <script src="/analytics.js" defer></script>
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/editorial.css">
+<link rel="stylesheet" href="/assets/editorial-pages.css">
+<script src="/assets/editorial.js" defer></script>
 </head>
 <body>
-<nav class="nav" aria-label="Main">
-  <a href="/" class="nav-logo" aria-label="Kinetix home"><img src="/images/brand/wordmark-white.png" alt="Kinetix"></a>
-  <div class="nav-links">
-    <a href="/#services">What we build</a>
-    <a href="/portfolio/">Work</a>
-    <a href="/ar/join" lang="ar" hreflang="ar">عربي</a>
-  </div>
-  <a href="/start" class="nav-cta">Start a project</a>
-</nav>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="page-head">
-  <div class="wrap">
-    <h1 class="page-title"><span>Freelancer?</span></h1>
-    <p class="page-sub">Send your portfolio and rate here. We reach out when a project fits.</p>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a href="/" class="wm" aria-label="Kinetix home">Kinetix</a>
+    <nav class="top-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/#services">What we build</a></li>
+        <li><a href="/portfolio/">Work</a></li>
+        <li><a href="/#process">Process</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/ar/join" lang="ar" hreflang="ar">عربي</a></li>
+      </ul>
+    </nav>
+    <a href="/start" class="top-cta-m">Start a project</a>
+    <a href="/start" class="top-cta">Start a project <span aria-hidden="true">→</span></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span class="burger-bars" aria-hidden="true"><i></i><i></i></span>
+    </button>
   </div>
 </header>
 
-<main class="sheet">
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <nav class="menu-nav" aria-label="Mobile">
+    <a href="/about.html"><span class="mn">01</span><span class="mb"><span class="mt">About</span><span class="ms">Who we are &amp; our philosophy</span></span></a>
+    <a href="/#services"><span class="mn">02</span><span class="mb"><span class="mt">What we build</span><span class="ms">Websites, stores and brand</span></span></a>
+    <a href="/portfolio/"><span class="mn">03</span><span class="mb"><span class="mt">Work</span><span class="ms">Selected projects &amp; case studies</span></span></a>
+    <a href="/#process"><span class="mn">04</span><span class="mb"><span class="mt">Process</span><span class="ms">How we work, step by step</span></span></a>
+    <a href="/articles/"><span class="mn">05</span><span class="mb"><span class="mt">Articles</span><span class="ms">Insights &amp; industry thinking</span></span></a>
+    <a href="/ar/join" lang="ar" hreflang="ar"><span class="mn">06</span><span class="mb"><span class="mt">عربي</span><span class="ms">النسخة العربية</span></span></a>
+  </nav>
+  <div class="menu-foot">
+    <a href="/start" class="btn btn-paper">Start a project <span aria-hidden="true">→</span></a>
+    <p>Projects from 750 KD</p>
+  </div>
+</div>
+
+<main id="main">
+<section class="phead" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="g phead-g">
+      <div style="--c:1/8">
+        <h1 class="ph-h1" id="h1" data-reveal><span class="ln"><span><span class="ac mark">Freelancer?</span></span></span></h1>
+        <p class="lead">Send your portfolio and rate here. We reach out when a project fits.</p>
+      </div>
+      <figure class="phead-ill" style="--c:8/13"><img src="/assets/illustrations/services.webp" width="406" height="457" alt="Hand-drawn compass crossed with a weaving shuttle" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+<section class="formsec">
   <div class="wrap">
     <form class="form" action="https://api.web3forms.com/submit" method="POST" data-studio-form data-kind="freelancer"
           data-sending="Sending…" data-ok="Sent. We reach out when a project fits."
@@ -73,31 +107,48 @@
       </div>
 
       <div class="submit-row">
-        <button type="submit" class="btn">Send</button>
+        <button type="submit" class="btn btn-ink">Send</button>
         <span class="submit-note">We reach out when a project fits.</span>
       </div>
       <p class="status" role="status" aria-live="polite"></p>
     </form>
+    
   </div>
+</section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <div class="foot-brand">
-      <a href="/" aria-label="Kinetix home"><img src="/images/brand/wordmark-white.png" alt="Kinetix"></a>
-      <p>Websites and online stores built to sell. Projects from 750 KD.</p>
+    <div class="g foot-g">
+      <div class="foot-brand" style="--c:1/6">
+        <p class="foot-tag" id="footer-tagline">Websites and online stores built to sell. Projects from 750 KD.</p>
+        <a href="https://instagram.com/kinetixkw" class="ig" id="footer-social-instagram" aria-label="Kinetix on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@kinetixkw</span></a>
+      </div>
+      <nav class="foot-nav" aria-label="Footer" style="--c:7/10">
+        <p class="label">Navigation</p>
+        <ul>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/#services">What we build</a></li>
+          <li><a href="/services/web-development.html">Websites and stores</a></li>
+          <li><a href="/services/brand-identity.html">Brand identity</a></li>
+          <li><a href="/portfolio/">Work</a></li>
+          <li><a href="/#process">Process</a></li>
+          <li><a href="/articles/">Articles</a></li>
+          <li><a href="/start">Start a project</a></li>
+          <li><a href="/join">Join as a freelancer</a></li>
+          <li><a href="/ar/join" lang="ar" hreflang="ar">عربي</a></li>
+        </ul>
+      </nav>
+      <div class="foot-loc" style="--c:10/13">
+        <p class="label">Address</p>
+        <p><strong>Salmiya, Kuwait</strong></p>
+      </div>
     </div>
-    <nav class="foot-links" aria-label="Footer">
-      <a href="/">Home</a>
-      <a href="/about.html">About</a>
-      <a href="/portfolio/">Work</a>
-      <a href="/articles/">Articles</a>
-      <a href="/start">Start a project</a>
-      <a href="/ar/join" lang="ar" hreflang="ar">عربي</a>
-    </nav>
-    <p class="foot-copy">© 2026 Kinetix. All rights reserved.</p>
+    <div class="foot-bottom"><span id="footer-copyright">© 2026 Kinetix. All rights reserved.</span><span><a href="mailto:hello@kinetixkw.com">Email</a> &nbsp;·&nbsp; <a href="/Privacy-Policy.txt">Privacy Policy</a></span></div>
   </div>
+  <div class="giant" aria-hidden="true">Kinetix</div>
 </footer>
+
 <script src="/assets/studio-form.js"></script>
 </body>
 </html>

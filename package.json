@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node tests/cms-roundtrip.mjs"
+    "test": "node tests/cms-roundtrip.mjs && node tests/inner-invariants.mjs"
   },
   "keywords": [],
   "author": "",
