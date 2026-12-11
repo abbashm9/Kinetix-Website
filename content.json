@@ -90,7 +90,7 @@
           "Packaging",
           "Retail Applications"
         ],
-        "desc": "A Kuwaiti loungewear label with a bilingual identity, logotype, five-petal mark, palette, packaging, and retail applications designed to sit comfortably beside the region’s most polished retail brands.",
+        "desc": "A loungewear label with a bilingual identity, logotype, five-petal mark, palette, packaging, and retail applications designed to sit comfortably beside the region’s most polished retail brands.",
         "images": [
           "/images/work/roselle-storefront.jpg",
           "/images/work/roselle-packaging.jpg",
@@ -109,7 +109,7 @@
       {
         "client": "Roselle Loungewear",
         "figure": "Brand Sprint",
-        "text": "A bilingual identity for a Kuwaiti loungewear label: logotype, five-petal mark, palette, packaging and retail concepts."
+        "text": "A bilingual identity for a loungewear label: logotype, five-petal mark, palette, packaging and retail concepts."
       }
     ]
   },
@@ -117,11 +117,11 @@
     "label": "How We Work",
     "headline": "Precision from",
     "headline_em": "day one.",
-    "desc": "Every project follows the same disciplined process, because great outcomes don't happen by accident.",
+    "desc": "Every project follows the same four steps, so you always know what happens next.",
     "steps": [
       {
         "name": "Discovery & Brief",
-        "desc": "We start by understanding your business, audience, goals, and competitive landscape. No assumptions, just sharp listening and the right questions."
+        "desc": "We start by understanding your business, audience, goals and competitors. No assumptions: we listen and ask the right questions."
       },
       {
         "name": "Strategy & Direction",
@@ -132,8 +132,8 @@
         "desc": "We design and build in short rounds, reviewed against your objectives at every milestone."
       },
       {
-        "name": "Launch & Optimize",
-        "desc": "We go live and track how it performs. Every build is monitored, tested and refined after launch."
+        "name": "Launch",
+        "desc": "We go live and check everything works from day one."
       }
     ]
   },

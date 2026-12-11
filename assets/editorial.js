@@ -77,6 +77,7 @@
   var chip = d.getElementById('chip'), rows = [].slice.call(d.querySelectorAll('.row[data-chip]'));
   var chipImgs = chip ? [].slice.call(chip.querySelectorAll('img')) : [];
   var cx = 0, cy = 0, tx = 0, ty = 0, chipOn = false, snap = false;
+  var rtl = root.dir === 'rtl', chipW = 300; /* RTL: chip sits left of the cursor so it never leaves the viewport */
   if (chip && fine.matches) {
     rows.forEach(function (row) {
       row.addEventListener('pointerenter', function (e) {
@@ -84,6 +85,7 @@
         chipImgs.forEach(function (im, k) { im.classList.toggle('on', k === i); });
         tx = e.clientX; ty = e.clientY;
         if (!chipOn) { cx = tx; cy = ty; }
+        if (rtl) chipW = chip.offsetWidth || 300;
         chipOn = true; chip.classList.add('on'); req();
       });
       row.addEventListener('pointermove', function (e) { tx = e.clientX; ty = e.clientY; req(); });
@@ -109,7 +111,7 @@
     }
     if (chip && chipOn || (chip && Math.abs(tx - cx) + Math.abs(ty - cy) > 0.5 && chip.classList.contains('on'))) {
       cx += (tx - cx) * 0.16; cy += (ty - cy) * 0.16;
-      chip.style.transform = 'translate3d(' + (cx + 28).toFixed(1) + 'px,' + (cy - 100).toFixed(1) + 'px,0)';
+      chip.style.transform = 'translate3d(' + (rtl ? Math.max(8, cx - 28 - chipW) : cx + 28).toFixed(1) + 'px,' + (cy - 100).toFixed(1) + 'px,0)';
       if (chipOn) again = true;
     }
     if (again) req();

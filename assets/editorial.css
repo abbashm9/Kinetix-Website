@@ -55,7 +55,7 @@ a{color:inherit}
 /* image unveil (move 2) */
 .frame{position:relative;overflow:hidden;display:block;background:var(--mid)}
 .frame img{width:100%;height:100%;object-fit:cover}
-.r-wide{aspect-ratio:2.5/1}.r-native{aspect-ratio:1920/754}.r-16-9{aspect-ratio:16/9}.r-4-3{aspect-ratio:4/3}.r-8-5{aspect-ratio:8/5}
+.r-wide{aspect-ratio:2.5/1}.r-native{aspect-ratio:1878/728}.r-16-9{aspect-ratio:16/9}.r-4-3{aspect-ratio:4/3}.r-8-5{aspect-ratio:8/5}
 .js .unv .frame{clip-path:inset(12% 0 12% 0)}
 .js .unv .frame img{transform:scale(1.08)}
 .js .unv.in .frame{clip-path:inset(0);transition:clip-path 1000ms var(--ease)}
@@ -75,8 +75,8 @@ a{color:inherit}
 .btn{display:inline-flex;align-items:center;gap:.6em;min-height:56px;padding:0 28px;font:600 17px/1 var(--f);text-decoration:none;border-radius:2px;transition:transform .16s var(--ease),background-color .16s}
 .btn:active{transform:scale(.97)}
 .btn-ink{background:var(--ink);color:var(--paper)}
-.btn-lime{background:var(--lime);color:var(--ink)}
-@media(hover:hover){.btn-ink:hover{background:var(--mid)}.btn-lime:hover{background:#d6f2a4}}
+.btn-paper{background:var(--paper);color:var(--ink)}
+@media(hover:hover){.btn-ink:hover{background:var(--mid)}.btn-paper:hover{background:var(--lime)}}
 
 /* header */
 .top{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--hair)}
@@ -88,7 +88,8 @@ a{color:inherit}
 .top-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:16px}
 .top-nav a:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
 .top-cta-m{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-weight:600;font-size:15px;color:var(--ink);text-underline-offset:.25em;text-decoration-thickness:2px}
-.top-cta{display:none;align-items:center;min-height:44px;padding:0 20px;background:var(--lime);color:var(--ink);font-weight:600;text-decoration:none;border-radius:2px}
+.top-cta{display:none;align-items:center;gap:8px;min-height:44px;padding:0 20px;background:var(--ink);color:var(--paper);font-weight:600;text-decoration:none;border-radius:2px;transition:background-color .16s}
+.top-cta:hover{background:var(--mid)}
 .burger{width:48px;height:48px;border:0;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;margin-right:-10px}
 .burger-bars{display:grid;gap:7px;width:26px}
 .burger-bars i{display:block;height:2px;background:currentColor;transition:transform .2s var(--ease)}
@@ -122,7 +123,7 @@ html.menu-open{overflow:hidden}
 .hero-label{color:var(--muted);margin-bottom:clamp(16px,1.8vw,24px)}
 .hero-fig{margin-top:8px}
 .hero-fig .frame{aspect-ratio:5/4;background:var(--paper)}
-.hero-fig img{object-position:100% 60%;filter:brightness(1.04);mix-blend-mode:darken}
+.hero-fig img{object-position:100% 60%}
 .hero-lower .lead{color:var(--ink);margin-bottom:20px}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
 @media(min-width:860px){
@@ -174,7 +175,7 @@ html.menu-open{overflow:hidden}
 @media(hover:hover) and (pointer:fine) and (min-width:860px){.chip{display:block}}
 
 /* work */
-#services{padding-bottom:0}
+#services{padding-top:clamp(36px,5vw,76px);padding-bottom:0}
 .dark.chapter{padding-top:clamp(64px,6.7vw,96px);padding-bottom:clamp(32px,4vw,56px)}
 .case{row-gap:clamp(24px,3vw,44px);margin-bottom:clamp(64px,9vw,140px);align-items:start}
 .case:last-child{margin-bottom:0}
@@ -202,7 +203,7 @@ html.menu-open{overflow:hidden}
 .js .proc-line i{transform:scaleY(0)}
 .step{display:grid;grid-template-columns:auto 1fr;gap:20px clamp(16px,3vw,40px);padding-block:clamp(20px,3vw,40px);border-bottom:1px solid var(--hair)}
 .step:first-child{padding-top:0}
-.step-num{font-weight:800;font-size:clamp(48px,7vw,112px);line-height:.85;letter-spacing:-.05em}
+.step-num{font-weight:800;font-size:clamp(48px,7vw,112px);line-height:.85;letter-spacing:-.05em;width:1.35em;white-space:nowrap}
 .step-name{margin-bottom:12px}
 .step p{color:var(--muted);max-width:30em}
 @media(min-width:860px){.step{min-height:22vh;align-content:start}}
@@ -210,12 +211,13 @@ html.menu-open{overflow:hidden}
 /* CTA slab */
 .slab{background:var(--lime);color:var(--ink);padding-block:clamp(44px,6vw,90px) clamp(72px,11vw,170px)}
 .slab .label{margin-bottom:clamp(20px,3vw,40px)}
-.slab-h{margin-bottom:clamp(32px,5vw,72px)}
+.slab-top{align-items:end;row-gap:clamp(20px,3vw,32px);margin-bottom:clamp(28px,4vw,56px)}
+.slab-h{margin:0}
 .slab .lead{color:var(--ink)}
-.slab-row{align-items:end;row-gap:28px}
-.slab-act{display:grid;gap:16px;justify-items:start}
-@media(min-width:860px){.slab-act{justify-items:end}.free{text-align:right}}
+.slab-row{align-items:center;row-gap:20px}
+.slab-act{display:grid;justify-items:start}
 .free a{text-underline-offset:.25em;text-decoration-thickness:2px;display:inline-block;padding-block:10px}
+@media(min-width:860px){.slab-act{justify-items:end}.free{text-align:end}.slab-row .lead{grid-row:1}.slab-act{grid-row:1}.free{grid-row:2}}
 
 /* footer */
 .foot{background:var(--ink);color:var(--paper);padding-top:clamp(56px,8vw,112px);overflow:hidden;position:relative}
@@ -237,15 +239,11 @@ html.menu-open{overflow:hidden}
   .row-shift,.btn,.burger-bars i,.menu{transition:none!important}
 }
 
-/* phase 2: illustrations (paper-coloured art: lift 4% then darken-blend so the paper ground becomes exactly the page colour, no box edges) */
-.ill-obj,.ill-proc,.slab-ill{background:var(--paper)}/* sticky/reveal parents isolate blending: blend against the figure's own paper */
-.ill-obj img,.ill-proc img,.slab-ill img{width:100%;height:auto;filter:brightness(1.04);mix-blend-mode:darken}
-.ill-obj{max-width:220px;aspect-ratio:1;overflow:hidden}
-.ill-obj img{transform:scale(2.15)}/* the object sits small in a roomy square: crop in */
-@media(min-width:860px){.ill-obj{grid-row:1;max-width:300px;align-self:end;justify-self:center;width:100%}}
+/* phase 2: illustrations. Plates are transparent WebP (paper and painted ground keyed out), so they sit straight on paper or lime: no boxes, no blend tricks. */
+.ill-obj{max-width:180px}
+.ill-obj img{width:100%;height:auto}
+@media(min-width:860px){.ill-obj{grid-row:1;max-width:240px;align-self:end;justify-self:center;width:100%}}
 .ill-proc{margin-top:clamp(20px,3vw,36px);max-width:440px}
-.slab-ill{background:var(--paper);margin-bottom:clamp(24px,4vw,48px);overflow:hidden}
-.slab-ill img{aspect-ratio:16/9;object-fit:cover;object-position:50% 100%}
-@media(min-width:860px){.slab-ill img{aspect-ratio:21/8}}
-/* phase 2 polish: dark frame round the Al Jadad art in the ink section */
-.dark .case-fig .frame{padding:clamp(8px,1.4vw,18px);background:var(--mid);border:1px solid var(--hair-d)}
+.ill-proc img{width:100%;height:auto}
+.slab-ill{margin:0;width:100%;max-width:min(100%,640px);margin-inline-start:auto}
+.slab-ill img{width:100%;height:auto}

@@ -11,11 +11,13 @@
 <link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kinetix">
-<meta property="og:locale" content="ar_KW">
+<meta property="og:locale" content="ar_AR">
 <meta property="og:url" content="https://www.kinetixkw.com/ar/">
 <meta property="og:title" content="Kinetix: مواقع ومتاجر إلكترونية تبيع لك">
 <meta property="og:description" content="مواقع ومتاجر إلكترونية تبيع لك، مع تتبع من أول يوم. Brand Sprint للهوية. المشاريع تبدأ من 750 د.ك.">
 <meta property="og:image" content="https://www.kinetixkw.com/brand_assets/og-cover-ar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Kinetix: مواقع ومتاجر إلكترونية تبيع لك">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kinetix: مواقع ومتاجر إلكترونية تبيع لك">
@@ -24,7 +26,6 @@
 <meta name="theme-color" content="#0F1117">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/amiri-bold-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/editorial.css">
 <link rel="stylesheet" href="/assets/editorial-ar.css">
@@ -70,14 +71,14 @@
 
 <!-- ── MOBILE MENU ── -->
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="القائمة" hidden>
-  <nav class="menu-nav" aria-label="القائمة للجوال">
+  <nav class="menu-nav" aria-label="قائمة الموقع">
     <a href="#services"><span class="mn">01</span><span class="mb"><span class="mt">اللي نبنيه</span><span class="ms">مواقع ومتاجر وهوية تجارية</span></span></a>
     <a href="#work"><span class="mn">02</span><span class="mb"><span class="mt">أعمالنا</span><span class="ms">مشاريع مختارة ودراسات حالة</span></span></a>
     <a href="#process"><span class="mn">03</span><span class="mb"><span class="mt">طريقة الشغل</span><span class="ms">كيف نشتغل خطوة خطوة</span></span></a>
     <a href="/" lang="en" hreflang="en"><span class="mn">04</span><span class="mb"><span class="mt">English</span><span class="ms">النسخة الإنجليزية</span></span></a>
   </nav>
   <div class="menu-foot">
-    <a href="/ar/start" class="btn btn-lime">ابدأ مشروعك <span aria-hidden="true">←</span></a>
+    <a href="/ar/start" class="btn btn-paper">ابدأ مشروعك <span aria-hidden="true">←</span></a>
     <p>المشاريع تبدأ من 750 د.ك.</p>
   </div>
 </div>
@@ -99,7 +100,7 @@
 
       <figure class="hero-fig" style="--c:1/13">
         <div class="frame">
-          <img src="/assets/illustrations/hero.webp" width="1600" height="900" alt="رسمة يدوية لحرفي يرسم لافتة وبجانبه ذراع آلية صغيرة تخيّط نفس اللافتة" fetchpriority="high" decoding="async">
+          <img src="/assets/illustrations/hero.webp" srcset="/assets/illustrations/hero-800.webp 800w, /assets/illustrations/hero.webp 1600w" sizes="(max-width: 859px) 100vw, 1312px" width="1600" height="900" alt="رسمة يدوية لحرفي يرسم لافتة وبجانبه ذراع آلية صغيرة تخيّط نفس اللافتة" fetchpriority="high" decoding="async">
         </div>
       </figure>
 
@@ -116,17 +117,17 @@
 
     <dl class="facts">
       <div><dt>الخليج + السعودية</dt><dd>مشاريع في أنحاء الخليج</dd></div>
-      <div><dt>عربي / <bdi dir="ltr">EN</bdi></dt><dd>مواقع بأكثر من لغة</dd></div>
-      <div><dt>750 د.ك.</dt><dd>المشاريع تبدأ من</dd></div>
+      <div><dt>عربي / إنجليزي</dt><dd>مواقع بأكثر من لغة</dd></div>
+      <div><dt>750 د.ك.</dt><dd>سعر البداية</dd></div>
     </dl>
   </div>
 
   <nav class="strip" aria-label="اللي نبنيه">
     <div class="wrap strip-in">
-      <a href="/services/web-development.html">مواقع</a>
-      <a href="/services/web-development.html">متاجر إلكترونية</a>
-      <a href="/services/web-development.html">تتبع</a>
-      <a href="/services/brand-identity.html"><bdi dir="ltr">Brand Sprint</bdi></a>
+      <a href="/services/web-development.html" hreflang="en">مواقع</a>
+      <a href="/services/web-development.html" hreflang="en">متاجر إلكترونية</a>
+      <a href="/services/web-development.html" hreflang="en">تتبع</a>
+      <a href="/services/brand-identity.html" hreflang="en">هوية تجارية</a>
     </div>
   </nav>
 </section>
@@ -137,13 +138,12 @@
     <div class="rule"><span>رقم 01</span><span id="services-label">اللي نبنيه</span><span><bdi dir="ltr">01 / 02</bdi></span></div>
     <div class="g chap-head">
       <h2 class="h2" id="services-title" data-reveal style="--c:1/6">
-        <span class="ln"><span>اللي</span></span>
-        <span class="ln"><span><span class="ac">نبنيه.</span></span></span>
+        <span class="ln"><span><span class="ac">اللي نبنيه.</span></span></span>
       </h2>
       <p class="lead" id="services-desc" style="--c:9/13">
         خدمتين نسويهم صح، وأغلب المشاريع تبدأ بالأولى.
       </p>
-      <figure class="ill-obj" style="--c:6/9"><img src="/assets/illustrations/services.webp" width="1200" height="1200" alt="رسمة يدوية لبيكار متقاطع مع مكوك نسيج" loading="lazy" decoding="async"></figure>
+      <figure class="ill-obj" style="--c:6/9"><img src="/assets/illustrations/services.webp" width="406" height="457" alt="رسمة يدوية لبيكار متقاطع مع مكوك نسيج" loading="lazy" decoding="async"></figure>
     </div>
 
     <ol class="index" id="index">
@@ -158,20 +158,20 @@
         <div class="row-side">
           <p>مبنية عشان تبيع، بالعربي والإنجليزي ولغات ثانية. والتتبع مركّب من أول يوم، فتعرف الطلبات والاستفسارات من وين جايتك.</p>
           <div class="tags"><i>عربي وإنجليزي</i><i>تتبع</i><i>دفع</i></div>
-          <a class="more" href="/services/web-development.html">شوف كيف نبني <span aria-hidden="true">←</span></a>
+          <a class="more" href="/services/web-development.html" hreflang="en">شوف كيف نبني <span aria-hidden="true">←</span></a>
         </div>
       </li>
       <li class="row" data-chip="1">
         <span class="row-num" aria-hidden="true">02</span>
         <div class="row-main">
-          <span class="kicker">اللي نبنيه: <bdi dir="ltr">02 / 02</bdi></span>
-          <h3 class="row-name"><span class="row-shift" dir="ltr">Brand Sprint</span></h3>
+          <span class="kicker">اللي نبنيه: <bdi dir="ltr">02 / 02</bdi> · <bdi dir="ltr">Brand Sprint</bdi></span>
+          <h3 class="row-name"><span class="row-shift">الهوية التجارية</span></h3>
         </div>
         <img class="row-thumb" src="/images/work/roselle-signage-m.jpg" width="820" height="612" alt="علامة Roselle Loungewear على جدار" loading="lazy" decoding="async">
         <div class="row-side">
-          <p>هوية تجارية كاملة في فترة قصيرة ونطاق محدد: نظام الشعار، الألوان، الخطوط، ودليل الاستخدام.</p>
+          <p>هوية تجارية كاملة في وقت قصير وبنطاق واضح من البداية: الشعار بأشكاله، الألوان، الخطوط ودليل الاستخدام.</p>
           <div class="tags"><i>نظام الشعار</i><i>الألوان</i><i>دليل الاستخدام</i></div>
-          <a class="more" href="/services/brand-identity.html">شوف كيف نبني <span aria-hidden="true">←</span></a>
+          <a class="more" href="/services/brand-identity.html" hreflang="en">شوف كيف نبني <span aria-hidden="true">←</span></a>
         </div>
       </li>
     </ol>
@@ -210,14 +210,14 @@
         <!-- CONFIRM C6 -->
         <!-- CONFIRM C14 -->
         <p>موقع عربي بالأساس يشتري منه الزوار دورات فيديو أونلاين. مبني على <bdi dir="ltr">WordPress</bdi> و <bdi dir="ltr">WooCommerce</bdi>، مع <bdi dir="ltr">Meta Pixel</bdi> و <bdi dir="ltr">Tag Manager</bdi> وتتبع أحداث من السيرفر.</p>
-        <a class="more" href="/portfolio/aljadad.html">شوف المشروع <span aria-hidden="true">←</span></a>
+        <a class="more" href="/portfolio/aljadad.html" hreflang="en">شوف المشروع <span aria-hidden="true">←</span></a>
       </div>
       <figure class="unv case-fig" data-unveil style="--c:1/13">
         <div class="frame r-native">
           <img src="/images/work/aljadad-social.jpg"
-               srcset="/images/work/aljadad-social-m.jpg 820w, /images/work/aljadad-social.jpg 1920w"
+               srcset="/images/work/aljadad-social-m.jpg 800w, /images/work/aljadad-social.jpg 1878w"
                sizes="(max-width: 859px) 100vw, 1312px"
-               width="1920" height="754" alt="تصميم حملة Al Jadad على السوشال ميديا" loading="lazy" decoding="async">
+               width="1878" height="728" alt="تصميم حملة Al Jadad على السوشال ميديا" loading="lazy" decoding="async">
         </div>
         <figcaption class="cap"><bdi>Al Jadad</bdi>، حملة السوشال ميديا</figcaption>
       </figure>
@@ -230,12 +230,12 @@
         <!-- CONFIRM C15 -->
         <span class="kicker">دراسة حالة: <bdi dir="ltr">Brand Sprint</bdi></span>
         <h3 class="h3 case-name"><bdi dir="ltr">Roselle Loungewear</bdi></h3>
-        <div class="scope"><i>الشعار والنظام البصري</i><i>التغليف</i><i>تطبيقات المحل</i></div>
+        <div class="scope"><i>الشعار والنظام البصري</i><i>التغليف</i><i>تصاميم المحل</i></div>
       </div>
       <div class="case-copy" style="--c:8/13">
         <!-- CONFIRM C15 (C15b) -->
-        <p>هوية بلغتين لعلامة ملابس بيت: شعار مكتوب، علامة بخمس بتلات، ألوان، تغليف وتصورات للمحل.</p>
-        <a class="more" href="/portfolio/roselle.html">شوف الهوية <span aria-hidden="true">←</span></a>
+        <p>هوية بلغتين لعلامة ملابس بيت: شعار نصي، رمز بخمس بتلات، ألوان، تغليف وتصاميم للمحل.</p>
+        <a class="more" href="/portfolio/roselle.html" hreflang="en">شوف الهوية <span aria-hidden="true">←</span></a>
       </div>
       <figure class="unv par case-fig" data-unveil style="--c:1/6">
         <div class="frame r-4-3">
@@ -250,9 +250,9 @@
           <img src="/images/work/roselle-storefront.jpg"
                srcset="/images/work/roselle-storefront-m.jpg 820w, /images/work/roselle-storefront.jpg 1920w"
                sizes="(max-width: 859px) 100vw, 50vw"
-               width="1920" height="1071" alt="واجهة محل Roselle Loungewear في مول، مضاءة وقت الغروب" loading="lazy" decoding="async">
+               width="1920" height="1071" alt="تصور لواجهة محل Roselle Loungewear في مول، مضاءة وقت الغروب" loading="lazy" decoding="async">
         </div>
-        <figcaption class="cap">واجهة محل <bdi>Roselle Loungewear</bdi></figcaption>
+        <figcaption class="cap">تصور لواجهة محل <bdi>Roselle Loungewear</bdi></figcaption>
       </figure>
     </article>
   </div>
@@ -269,9 +269,9 @@
           <span class="ln"><span><span class="ac">أول يوم.</span></span></span>
         </h2>
         <p class="lead" id="process-desc">
-          كل مشروع يمشي على نفس الخطوات المنظمة، لأن النتايج الحلوة ما تجي بالصدفة.
+          كل مشروع يمشي على نفس الخطوات الأربع، عشان تعرف دايم شنو الجاي.
         </p>
-        <figure class="ill-proc"><img src="/assets/illustrations/process.webp" width="1200" height="900" alt="رسمة يدوية لحرفي يرسم تصميم موقع على طاولة رسم" loading="lazy" decoding="async"></figure>
+        <figure class="ill-proc"><img src="/assets/illustrations/process.webp" srcset="/assets/illustrations/process-800.webp 800w, /assets/illustrations/process.webp 1200w" sizes="(max-width: 480px) 90vw, 440px" width="1200" height="900" alt="رسمة يدوية لحرفي يرسم تصميم موقع على طاولة رسم" loading="lazy" decoding="async"></figure>
       </div>
 
       <div class="proc-steps" id="proc-steps" style="--c:7/13">
@@ -280,29 +280,29 @@
           <li class="step">
             <span class="step-num" aria-hidden="true">01</span>
             <div>
-              <h3 class="h3 step-name">الاستكشاف والبريف</h3>
-              <p>نبدأ بفهم شغلك وجمهورك وأهدافك ومنافسينك. بدون افتراضات، بس استماع زين وأسئلة صح.</p>
+              <h3 class="h3 step-name">نفهم شغلك</h3>
+              <p>نبدأ بفهم شغلك وجمهورك وأهدافك ومنافسينك. ما نفترض شي، نسمع زين ونسأل الأسئلة الصح.</p>
             </div>
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true">02</span>
             <div>
-              <h3 class="h3 step-name">الاستراتيجية والاتجاه</h3>
-              <p>نتفق على النطاق والهيكل وسعر ثابت قبل لا نحرك أي بكسل.</p>
+              <h3 class="h3 step-name">نتفق على الخطة والسعر</h3>
+              <p>نتفق على المطلوب وهيكل الموقع وسعر ثابت، قبل لا نبدأ التصميم.</p>
             </div>
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true">03</span>
             <div>
-              <h3 class="h3 step-name">التنفيذ والإنتاج</h3>
-              <p>نصمم ونبني على جولات قصيرة، ونراجعها مع أهدافك عند كل مرحلة.</p>
+              <h3 class="h3 step-name">نصمم ونبني</h3>
+              <p>نصمم ونبني على مراحل قصيرة، وكل مرحلة نراجعها وياك على أهدافك.</p>
             </div>
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true">04</span>
             <div>
-              <h3 class="h3 step-name">الإطلاق والتحسين</h3>
-              <p>نطلق ونتابع الأداء. كل مشروع نراقبه ونختبره ونحسّنه بعد الإطلاق.</p>
+              <h3 class="h3 step-name">نطلق الشغل</h3>
+              <p>نطلق الشغل ونتأكد إن كل شي شغال صح من أول يوم.</p>
             </div>
           </li>
         </ol>
@@ -315,19 +315,21 @@
 <section class="slab" id="contact" aria-labelledby="contact-tagline">
   <div class="wrap">
     <p class="label" id="contact-accepting">نستقبل مشاريع جديدة</p>
-    <h2 class="display slab-h" id="contact-tagline" data-reveal>
-      <span class="ln"><span>المشاريع تبدأ من</span></span>
-      <span class="ln"><span><span class="ac">750 د.ك.</span></span></span>
-    </h2>
-    <figure class="slab-ill"><img src="/assets/illustrations/cta.webp" width="1600" height="900" alt="رسمة يدوية لحرفي متكئ على طاولة بلون الليمون ويشير إلى زر دائري" loading="lazy" decoding="async"></figure>
+    <div class="g slab-top">
+      <h2 class="display slab-h" id="contact-tagline" data-reveal style="--c:1/8">
+        <span class="ln"><span>المشاريع</span></span>
+        <span class="ln"><span>من <span class="ac">750 د.ك.</span></span></span>
+      </h2>
+      <figure class="slab-ill" style="--c:8/13"><img src="/assets/illustrations/cta.webp" srcset="/assets/illustrations/cta-700.webp 700w, /assets/illustrations/cta.webp 1000w" sizes="(max-width: 859px) 90vw, 520px" width="1000" height="535" alt="رسمة يدوية لحرفي متكئ على الطاولة ويشير إلى زر دائري" loading="lazy" decoding="async"></figure>
+    </div>
     <div class="g slab-row">
       <p class="lead" id="contact-sub" style="--c:1/7">
         كل مشروع ياخذ سعر ثابت بعد مكالمة قصيرة.
       </p>
       <div style="--c:7/13" class="slab-act">
         <a href="/ar/start" class="btn btn-ink" id="contact-start">ابدأ مشروعك <span aria-hidden="true">←</span></a>
-        <p class="free">مستقل؟ <a href="/ar/join">ارسل أعمالك وسعرك هنا.</a></p>
       </div>
+      <p class="free" style="--c:7/13">تشتغل فريلانس؟ <a href="/ar/join">أرسل أعمالك وسعرك هنا.</a></p>
     </div>
   </div>
 </section>
@@ -352,12 +354,12 @@
           <li><a href="#work">أعمالنا</a></li>
           <li><a href="#process">طريقة الشغل</a></li>
           <li><a href="/ar/start">ابدأ مشروعك</a></li>
-          <li><a href="/ar/join">مستقل؟ انضم لنا</a></li>
+          <li><a href="/ar/join">تشتغل فريلانس؟ انضم لنا</a></li>
           <li><a href="/" lang="en" hreflang="en">English</a></li>
         </ul>
       </nav>
       <div class="foot-loc" style="--c:10/13">
-        <p class="label">الموقع</p>
+        <p class="label">العنوان</p>
         <p><strong>السالمية، الكويت</strong></p>
       </div>
     </div>
