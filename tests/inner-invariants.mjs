@@ -48,7 +48,8 @@ const scripts = s => [...s.matchAll(/<script\b[^>]*\bsrc="([^"]+)"/g)].map(m => 
 
 let fail = 0; const bad = (p, m) => { fail++; console.log('FAIL', p, m); };
 for (const p of pages) {
-  const o = old(p), n = cur(p);
+  let o = old(p); const n = cur(p);
+  if (p === 'about.html') o = o.replace('Based in Kuwait, working in Arabic and English.', 'Working in Arabic and English.'); // rule-forced 2026-12-11 (no Kuwait-based)
   for (const [name, fn] of [['meta', metas], ['canonical/hreflang', canon], ['json-ld', ld]]) {
     const miss = [...fn(o)].filter(x => !fn(n).has(x));
     if (miss.length) bad(p, `${name} missing: ${miss.map(x => x.slice(0, 90)).join(' || ')}`);

@@ -1,9 +1,8 @@
 # Kinetix
 
 > Kinetix is a small studio that builds websites and online stores that sell,
-> with tracking built in. We also build brand identities (Brand Sprint) and
-> look after the sites we build with a care plan. Projects from 750 KD,
-> fixed quote after a short call.
+> with tracking built in. We also build brand identities (Brand Sprint).
+> Projects from 750 KD, fixed quote after a short call.
 
 - **Website:** https://www.kinetixkw.com
 - **Based in:** Salmiya, Kuwait. Works remotely with clients in other markets.
@@ -14,7 +13,6 @@
 ## What we build
 - [Website and online store development](https://www.kinetixkw.com/services/web-development.html): Websites and online stores built to sell, in Arabic, English and more, with tracking from day one.
 - [Brand Sprint](https://www.kinetixkw.com/services/brand-identity.html): A fixed-scope brand identity: logo system, palette, type and guidelines.
-- Care plan: Monthly updates, fixes and backups for sites we built. Described on the web development page.
 
 ## What we do not offer
 - Mobile apps, AI systems, chatbots, WhatsApp agents, social media management, ad management or content retainers.
