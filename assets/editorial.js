@@ -9,7 +9,7 @@
   var burger = d.getElementById('burger'), menu = d.getElementById('menu');
   function setMenu(open) {
     burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    burger.setAttribute('aria-label', open ? (burger.getAttribute('data-label-close') || 'Close menu') : (burger.getAttribute('data-label-open') || 'Open menu'));
     root.classList.toggle('menu-open', open);
     if (open) {
       menu.hidden = false;
