@@ -30,11 +30,7 @@ body{line-height:1.8}
 
 /* hero */
 .hero-text{text-align:start}
-@media(min-width:860px){
-  .hero-fig{margin:0 0 0 calc(var(--pad) * -1)}
-  .hero-fig .cap{padding-right:0}
-}
-.hero-fig img{object-position:70% 50%}
+.hero-fig img{transform:scaleX(-1)}
 .facts dt{line-height:1.2}
 
 /* services */
