@@ -57,4 +57,17 @@ body{line-height:1.8}
 bdi[dir=ltr],.ltr{unicode-bidi:isolate;direction:ltr}
 
 /* Latin brand names never break across lines */
-.case-copy bdi,.case-name bdi,.scope bdi,.kicker bdi{white-space:nowrap}
+.case-copy bdi,.case-name bdi,.scope bdi,.kicker bdi,.lead bdi,.incl bdi,.strip bdi,.more bdi{white-space:nowrap}
+
+/* homepage blocks from home.css (two-pass test 2026-12-22), mirrored for RTL */
+@media(max-width:599px){.facts dd{text-align:left}}
+.strip a span{margin-left:0;margin-right:.4em}
+@media(hover:hover){.strip a:hover span{transform:translateX(-3px)}}
+.incl li{padding-left:0;padding-right:26px;line-height:1.6}
+.incl li::before{left:auto;right:0}
+.browser::before{left:auto;right:14px}
+.faq-list summary{letter-spacing:0;line-height:1.5}
+.faq-list details p{line-height:1.8}
+@media(max-width:859px){
+  .hero-fig img{transform:scale(-1.3,1.3);transform-origin:16% 56%}
+}

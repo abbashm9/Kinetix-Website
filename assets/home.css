@@ -1,4 +1,4 @@
-/* Kinetix EN homepage only (two-pass test 2026-12-22). Loaded after editorial.css by /index.html. */
+/* Kinetix homepage (two-pass test 2026-12-22). Loaded after editorial.css by /index.html and /ar/index.html (RTL overrides in editorial-ar.css). */
 
 /* hero facts: readable on phones (stacked rows instead of three cramped columns) */
 @media(max-width:599px){
