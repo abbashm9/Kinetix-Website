@@ -1,0 +1,35 @@
+/* Kinetix EN homepage only (two-pass test 2026-12-22). Loaded after editorial.css by /index.html. */
+
+/* hero facts: readable on phones (stacked rows instead of three cramped columns) */
+@media(max-width:599px){
+  .facts{grid-template-columns:1fr;gap:0}
+  .facts div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--hair)}
+  .facts dd{margin-top:0;text-align:right}
+}
+.strip a span{margin-left:.4em;color:var(--muted);transition:transform .16s var(--ease)}
+@media(hover:hover){.strip a:hover span{transform:translateX(3px)}}
+
+/* services: tighter head, included list */
+#services .chap-head{margin-bottom:clamp(32px,4vw,64px)}
+.incl{display:grid;gap:10px;margin:2px 0 4px}
+.incl li{position:relative;padding-left:26px;font-size:16px;line-height:1.45}
+.incl li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(-45deg) translateY(-3px)}
+.row-name{margin-top:0}
+
+/* work: live-site frame + paired links */
+.browser{border:1px solid var(--hair-d);border-top:28px solid var(--mid)}
+.browser::before{content:"";position:absolute;top:-18px;left:14px;width:42px;height:8px;background:radial-gradient(circle,var(--muted-d) 3px,transparent 3.5px) 0 0/14px 8px repeat-x;z-index:1}
+.browser img{object-position:top}
+.case-links{display:flex;flex-wrap:wrap;gap:0 24px}
+
+/* faq */
+.faq{padding-top:clamp(56px,7vw,100px)}
+.faq-g{row-gap:32px;align-items:start}
+.faq-list{border-top:1px solid var(--hair)}
+.faq-list details{border-bottom:1px solid var(--hair)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:16px 0;font-weight:700;font-size:clamp(19px,1.6vw,24px);letter-spacing:-.02em;line-height:1.25}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-weight:400;font-size:28px;line-height:1;flex:none;transition:transform .2s var(--ease)}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{color:var(--muted);max-width:34em;padding:0 0 22px}
+@media(prefers-reduced-motion:reduce){.faq-list summary::after,.strip a span{transition:none}}
