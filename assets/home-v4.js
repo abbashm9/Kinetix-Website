@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   var d = document;
+  d.documentElement.classList.add('v4js');
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ── tabs (WAI-ARIA tablist, automatic activation) ── */
@@ -11,6 +12,7 @@
     var panels = tabs.map(function (t) { return d.getElementById(t.getAttribute('aria-controls')); });
     if (!list || !tabs.length) return;
     list.hidden = false;
+    panels.forEach(function (p, k) { p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', tabs[k].id); p.tabIndex = 0; });
     function select(i, focus) {
       tabs.forEach(function (t, k) {
         var on = k === i;

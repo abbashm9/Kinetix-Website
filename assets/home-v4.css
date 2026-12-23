@@ -13,7 +13,7 @@
 .btn-ic{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--lime);color:var(--ink);transition:transform .35s var(--ease)}
 .btn-ic svg{transition:transform .35s var(--ease)}
 @media(hover:hover){.btn-pill:hover{background:var(--mid)}.btn-pill:hover .btn-ic{transform:scale(1.06)}.btn-pill:hover .btn-ic svg{transform:translateX(2px)}}
-.slab .btn-pill:focus-visible,.btn-pill:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:999px}
+.btn-pill:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:999px}
 
 /* ── hero ── */
 .v4-hero{padding-top:clamp(20px,3vw,48px)}
@@ -78,17 +78,17 @@
 
 /* entrance */
 @media(prefers-reduced-motion:no-preference){
-  .js .pf-shell{clip-path:inset(9% 7% 9% 7% round 32px)}
-  .js .pf.in .pf-shell{clip-path:inset(0 round 32px);transition:clip-path .7s var(--ease)}
-  .js .pf-phone,.js .pf-card{opacity:0;translate:0 26px}
-  .js .pf.in .pf-phone{opacity:1;translate:0 0;transition:opacity .7s var(--ease) .28s,translate .7s var(--ease) .28s}
-  .js .pf.in .pf-card{opacity:1;translate:0 0;transition:opacity .7s var(--ease) .36s,translate .7s var(--ease) .36s}
+  .v4js .pf-shell{clip-path:inset(9% 7% 9% 7% round 32px)}
+  .v4js .pf.in .pf-shell{clip-path:inset(0 round 32px);transition:clip-path .7s var(--ease)}
+  .v4js .pf-phone,.v4js .pf-card{opacity:0;translate:0 26px}
+  .v4js .pf.in .pf-phone{opacity:1;translate:0 0;transition:opacity .7s var(--ease) .28s,translate .7s var(--ease) .28s}
+  .v4js .pf.in .pf-card{opacity:1;translate:0 0;transition:opacity .7s var(--ease) .36s,translate .7s var(--ease) .36s}
 }
 
 /* ── generic rise-in ── */
 @media(prefers-reduced-motion:no-preference){
-  .js [data-rise]{opacity:0;translate:0 18px}
-  .js [data-rise].in{opacity:1;translate:0 0;transition:opacity .6s var(--ease) var(--d,0ms),translate .7s var(--ease) var(--d,0ms)}
+  .v4js [data-rise]{opacity:0;translate:0 18px}
+  .v4js [data-rise].in{opacity:1;translate:0 0;transition:opacity .6s var(--ease) var(--d,0ms),translate .7s var(--ease) var(--d,0ms)}
 }
 
 /* ── who we help (tabs) ── */
@@ -114,11 +114,11 @@
 .tp-vis{display:grid;place-items:center;padding:clamp(20px,3vw,36px) 0;border-radius:20px;background:linear-gradient(160deg,rgba(15,17,23,.05),rgba(15,17,23,.02));box-shadow:inset 0 0 0 1px var(--ring);overflow:hidden}
 @media(min-width:860px){.tp{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
 /* JS on: panels stack in one cell, crossfade, no layout jump */
-.js .tabs-panels{display:grid}
-.js .tp{grid-area:1/1;margin:0;opacity:0;visibility:hidden;pointer-events:none;translate:0 8px;transition:opacity .26s var(--ease),translate .26s var(--ease),visibility 0s .26s}
-.js .tp.is-active{opacity:1;visibility:visible;pointer-events:auto;translate:0 0;transition:opacity .26s var(--ease),translate .26s var(--ease),visibility 0s}
-.js .tp .pm{transform:translateX(18px);transition:transform .34s var(--ease)}
-.js .tp.is-active .pm{transform:none;transition-delay:.04s}
+.v4js .tabs-panels{display:grid}
+.v4js .tp{grid-area:1/1;margin:0;opacity:0;visibility:hidden;pointer-events:none;translate:0 8px;transition:opacity .26s var(--ease),translate .26s var(--ease),visibility 0s .26s}
+.v4js .tp.is-active{opacity:1;visibility:visible;pointer-events:auto;translate:0 0;transition:opacity .26s var(--ease),translate .26s var(--ease),visibility 0s}
+.v4js .tp .pm{transform:translateX(18px);transition:transform .34s var(--ease)}
+.v4js .tp.is-active .pm{transform:none;transition-delay:.04s}
 
 /* css-drawn phone */
 .pm{width:min(210px,62%);aspect-ratio:9/15;padding:7px;border-radius:30px;background:var(--ink);box-shadow:0 0 0 1px rgba(15,17,23,.5),0 26px 40px -16px rgba(15,17,23,.5),0 8px 14px -8px rgba(15,17,23,.3)}
@@ -206,8 +206,8 @@
 
 @media(prefers-reduced-motion:reduce){
   .btn-pill,.btn-ic,.btn-ic svg,.pf-lay,.bz,.tp,.tp .pm,.tabs-list [role=tab],.v4 .faq-list details::details-content{transition:none!important;animation:none!important}
-  .js .pf-shell,.js .pf-browser,.js .pf-phone,.js .pf-card,.js [data-rise],.js .pill,.js .v4-hero .lead,.js .v4-hero .hero-actions,.js .hero-note{opacity:1!important;translate:none!important;transform:none!important;clip-path:none!important;animation:none!important}
-  .js .tp .pm{transform:none!important}
+  .v4js .pf-shell,.v4js .pf-browser,.v4js .pf-phone,.v4js .pf-card,.v4js [data-rise],.js .pill,.js .v4-hero .lead,.js .v4-hero .hero-actions,.js .hero-note{opacity:1!important;translate:none!important;transform:none!important;clip-path:none!important;animation:none!important}
+  .v4js .tp .pm{transform:none!important}
 }
 
 /* fixes after first visual pass */
