@@ -80,7 +80,9 @@
 <link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/editorial.css">
 <link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/home-v4.css">
 <script src="/assets/editorial.js" defer></script>
+<script src="/assets/home-v4.js" defer></script>
 <script src="/analytics.js" defer></script>
 <script type="application/ld+json">
 {
@@ -104,16 +106,17 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "How much does a project cost?", "acceptedAnswer": {"@type": "Answer", "text": "Projects start from 750 KD. You get one fixed price after a short call, based on the pages, the store and the languages you need."}},
+    {"@type": "Question", "name": "How much does a project cost?", "acceptedAnswer": {"@type": "Answer", "text": "Projects start from 750 KD (about US$2,450). You get one fixed price after a short call, based on the pages, the store and the languages you need."}},
     {"@type": "Question", "name": "Is there a monthly fee?", "acceptedAnswer": {"@type": "Answer", "text": "No. We quote the project once and build it. No retainer."}},
     {"@type": "Question", "name": "Can you build in Arabic and English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our builds are Arabic-first or bilingual, and we can add other languages."}},
     {"@type": "Question", "name": "Can my team update the site after launch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We set up a CMS, WordPress or one that fits the project, so your team can edit pages and products without a developer."}},
-    {"@type": "Question", "name": "How will I know the site is selling?", "acceptedAnswer": {"@type": "Answer", "text": "Meta Pixel, Google tag and conversion events are set up and tested before launch, so you can see which orders and leads came from which ad or page."}}
+    {"@type": "Question", "name": "How will I know the site is selling?", "acceptedAnswer": {"@type": "Answer", "text": "Meta Pixel, Google tag and conversion events are set up and tested before launch, so you can see which orders and leads came from which ad or page."}},
+    {"@type": "Question", "name": "Do you work with businesses outside the Gulf?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We work remotely in English or Arabic, and schedule calls in your time zone."}}
   ]
 }
 </script>
 </head>
-<body>
+<body class="v4">
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- ── HEADER ── wordmark alone, no icon -->
@@ -160,114 +163,232 @@
 <main id="main">
 
 <!-- ── HERO ── -->
-<section class="hero" id="hero" aria-labelledby="hero-headline">
+<section class="hero v4-hero" id="hero" aria-labelledby="hero-headline">
   <div class="wrap">
-    <p class="label hero-label" id="hero-eyebrow">Websites and online stores for GCC + KSA businesses</p>
-    <div class="g hero-g">
-      <div class="hero-text" style="--c:1/9">
+    <div class="g v4-hero-g">
+      <div class="v4-hero-text" style="--c:1/7">
+        <p class="pill" id="hero-eyebrow"><i aria-hidden="true"></i>Independent web studio · Working worldwide</p>
         <h1 class="display" id="hero-headline" data-reveal>
-          <span class="ln"><span>We build</span></span>
-          <span class="ln"><span>websites</span></span>
-          <span class="ln"><span>and stores</span></span>
-          <span class="ln"><span>that <span class="ac mark">sell.</span></span></span>
+          <span class="ln"><span>Websites that</span></span>
+          <span class="ln"><span>bring in</span></span>
+          <span class="ln"><span><span class="ac mark">customers.</span></span></span>
         </h1>
-      </div>
-
-      <figure class="hero-fig" style="--c:1/13">
-        <div class="frame">
-          <img src="/assets/illustrations/hero.webp" srcset="/assets/illustrations/hero-800.webp 800w, /assets/illustrations/hero.webp 1600w" sizes="(max-width: 859px) 100vw, 1312px" width="1600" height="900" alt="Hand-drawn illustration of a craftsperson painting a sign while a small robot arm stitches the same banner beside them" fetchpriority="high" decoding="async">
-        </div>
-      </figure>
-
-      <div class="hero-lower" style="--c:1/7">
-        <p class="lead" id="hero-subtext">
-          You talk to the founder, you get one fixed price, and tracking is tested before launch, so you can see which orders came from where. Arabic, English and more.
-        </p>
+        <p class="lead" id="hero-subtext">We design and build fast websites and online stores, set up the tracking so you can see where every call, booking and sale came from, and quote one fixed price. You talk to the founder from the first call to launch.</p>
         <div class="hero-actions">
-          <a href="/start" class="btn btn-ink" id="hero-cta-primary">Start a project <span aria-hidden="true">→</span></a>
-          <a href="#work" class="tlink" id="hero-cta-secondary">See the work first</a>
+          <a href="/start" class="btn-pill" id="hero-cta-primary"><span>Start a project</span><span class="btn-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          <a href="#work" class="tlink" id="hero-cta-secondary">See real work</a>
+        </div>
+        <p class="hero-note">Six short questions. Reply within one working day.</p>
+      </div>
+
+      <div class="pf-wrap" style="--c:7/13">
+        <div class="pf" id="proof">
+          <div class="pf-shell">
+            <div class="pf-core">
+              <div class="pf-lay pf-lay-b">
+                <div class="pf-browser">
+                  <div class="pf-bar"><i></i><i></i><i></i><span class="pf-chip"><b aria-hidden="true"></b>aljadad.com · live</span></div>
+                  <img src="/images/work/aljadad-site.jpg" srcset="/images/work/aljadad-site-m.jpg 820w, /images/work/aljadad-site.jpg 1920w" sizes="(max-width: 859px) 90vw, 640px" width="1920" height="1200" alt="Al Jadad course platform homepage, live at aljadad.com" fetchpriority="high" decoding="async">
+                </div>
+              </div>
+              <div class="pf-lay pf-lay-p" data-depth="1">
+                <figure class="pf-phone">
+                  <img src="/images/work/aljadad-phone.jpg" srcset="/images/work/aljadad-phone-m.jpg 369w, /images/work/aljadad-phone.jpg 554w" sizes="(max-width: 859px) 34vw, 240px" width="554" height="1200" alt="Al Jadad on a phone" decoding="async">
+                </figure>
+              </div>
+              <div class="pf-lay pf-lay-c" data-depth="-1">
+                <div class="pf-card">
+                  <p class="pf-card-t">Tracking on aljadad.com</p>
+                  <ul>
+                    <li><span class="ck" aria-hidden="true"></span>Meta Pixel</li>
+                    <li><span class="ck" aria-hidden="true"></span>Google Tag Manager</li>
+                    <li><span class="ck" aria-hidden="true"></span>Server-side events</li>
+                    <li><span class="ck" aria-hidden="true"></span>Each sale counted once</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
 
-    <dl class="facts">
-      <div><dt>750 KD</dt><dd>Projects from</dd></div>
-      <div><dt>Fixed</dt><dd>Price, quoted after a short call</dd></div>
-      <div><dt>1 day</dt><dd>We reply within one working day</dd></div>
-    </dl>
+    <ul class="v4-facts" aria-label="How we work">
+      <li>Fixed price, quoted once</li>
+      <li>Founder on every call</li>
+      <li>Arabic, English and more</li>
+    </ul>
   </div>
+</section>
 
-  <nav class="strip" aria-label="What we build">
-    <div class="wrap strip-in">
-      <a href="/services/web-development.html">Websites <span aria-hidden="true">→</span></a>
-      <a href="/services/web-development.html">Online stores <span aria-hidden="true">→</span></a>
-      <a href="/services/web-development.html">Tracking <span aria-hidden="true">→</span></a>
-      <a href="/services/brand-identity.html">Brand Sprint <span aria-hidden="true">→</span></a>
+<!-- ── WHO WE HELP ── -->
+<section class="chapter v4-who" id="who" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="rule"><span>No. 01</span><span id="who-label">Who we help</span><span>4 kinds of business</span></div>
+    <div class="g chap-head">
+      <h2 class="h2" id="who-title" data-reveal style="--c:1/8">
+        <span class="ln"><span>Built around</span></span>
+        <span class="ln"><span><span class="ac">how you get customers.</span></span></span>
+      </h2>
+      <p class="lead" id="who-desc" style="--c:8/13">Every business gets customers differently. The site is built around yours: the button that matters stays on screen, every enquiry gets a reply, and every lead is tracked to where it came from.</p>
     </div>
-  </nav>
+
+    <div class="tabs" id="who-tabs" data-tabs>
+      <div class="tabs-list" role="tablist" aria-label="Kinds of business" hidden>
+        <button type="button" role="tab" id="tab-clinics" aria-controls="panel-clinics" aria-selected="true">Clinics</button>
+        <button type="button" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="false" tabindex="-1">Home services</button>
+        <button type="button" role="tab" id="tab-law" aria-controls="panel-law" aria-selected="false" tabindex="-1">Law firms</button>
+        <button type="button" role="tab" id="tab-shops" aria-controls="panel-shops" aria-selected="false" tabindex="-1">Shops &amp; brands</button>
+      </div>
+      <div class="tabs-panels">
+
+        <div class="tp is-active" role="tabpanel" id="panel-clinics" aria-labelledby="tab-clinics">
+          <div class="tp-copy">
+            <h3 class="h3">Fill the chair, not the voicemail.</h3>
+            <ul class="tp-list">
+              <li>A Book button that stays on screen, plus tap-to-call and WhatsApp</li>
+              <li>Treatment pages that answer what patients ask before they book</li>
+              <li>Tracking on every booking and call tap, so you know which ads bring patients</li>
+            </ul>
+          </div>
+          <div class="tp-vis" aria-hidden="true">
+            <div class="pm"><div class="pm-scr">
+              <div class="pm-top"><i class="pm-logo"></i><i class="pm-menu"></i></div>
+              <p class="pm-h">Book your visit</p>
+              <i class="pm-line"></i><i class="pm-line s"></i>
+              <p class="pm-lab">Pick a time</p>
+              <div class="pm-chips"><span class="on">Morning</span><span>Afternoon</span></div>
+              <div class="pm-field"><i></i></div>
+              <div class="pm-bar"><span class="pm-btn">Book</span><span class="pm-call"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span></div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="tp" role="tabpanel" id="panel-home" aria-labelledby="tab-home">
+          <div class="tp-copy">
+            <h3 class="h3">Get the call before the next company does.</h3>
+            <ul class="tp-list">
+              <li>A call button that never scrolls away</li>
+              <li>A quote form with an instant reply, so nobody waits</li>
+              <li>A page for each service and area you cover</li>
+            </ul>
+          </div>
+          <div class="tp-vis" aria-hidden="true">
+            <div class="pm"><div class="pm-scr">
+              <div class="pm-top"><i class="pm-logo"></i><i class="pm-menu"></i></div>
+              <div class="pm-sos"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Emergency? Call now</div>
+              <p class="pm-h">Get a quote</p>
+              <div class="pm-field"><em>Name</em></div>
+              <div class="pm-field"><em>Phone</em></div>
+              <div class="pm-field tall"><em>What do you need?</em></div>
+              <div class="pm-bar"><span class="pm-btn wide">Send request</span></div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="tp" role="tabpanel" id="panel-law" aria-labelledby="tab-law">
+          <div class="tp-copy">
+            <h3 class="h3">Turn late-night searches into consultations.</h3>
+            <ul class="tp-list">
+              <li>Practice-area pages written around the client's actual question</li>
+              <li>A consultation request with an instant acknowledgement</li>
+              <li>Tracking on every enquiry, page by page</li>
+            </ul>
+          </div>
+          <div class="tp-vis" aria-hidden="true">
+            <div class="pm"><div class="pm-scr">
+              <div class="pm-top"><i class="pm-logo"></i><i class="pm-menu"></i></div>
+              <p class="pm-h">Request a consultation</p>
+              <div class="pm-field"><em>Your name</em></div>
+              <div class="pm-field"><em>Your question</em></div>
+              <span class="pm-btn wide solo">Request</span>
+              <p class="pm-lab">Practice areas</p>
+              <ul class="pm-areas"><li>Family<b></b></li><li>Property<b></b></li><li>Business<b></b></li></ul>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="tp" role="tabpanel" id="panel-shops" aria-labelledby="tab-shops">
+          <div class="tp-copy">
+            <h3 class="h3">Stores that sell, in more than one language.</h3>
+            <ul class="tp-list">
+              <li>Checkout, payments and a store your team can edit</li>
+              <li>Arabic and English built in, not bolted on</li>
+              <li>Every order traced back to the ad or page it came from</li>
+            </ul>
+            <p class="tp-note">This is where our live work is: see Al Jadad below.</p>
+          </div>
+          <div class="tp-vis" aria-hidden="true">
+            <div class="pm"><div class="pm-scr">
+              <div class="pm-top"><i class="pm-logo"></i><span class="pm-lang"><b>EN</b><u>AR</u></span></div>
+              <div class="pm-prod"><i></i></div>
+              <i class="pm-line"></i><i class="pm-line s"></i>
+              <div class="pm-bar"><span class="pm-btn wide">Add to cart</span></div>
+            </div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ── SERVICES ── -->
-<section class="chapter" id="services" aria-labelledby="services-title">
+<section class="chapter v4-svc" id="services" aria-labelledby="services-title">
   <div class="wrap">
-    <div class="rule"><span>No. 01</span><span id="services-label">What we build</span><span>2 services</span></div>
+    <div class="rule"><span>No. 02</span><span id="services-label">What we build</span><span>3 things</span></div>
     <div class="g chap-head">
-      <h2 class="h2" id="services-title" data-reveal style="--c:1/7">
-        <span class="ln"><span>Two things,</span></span>
+      <h2 class="h2" id="services-title" data-reveal style="--c:1/8">
+        <span class="ln"><span>Three things,</span></span>
         <span class="ln"><span>done <span class="ac">properly.</span></span></span>
       </h2>
-      <p class="lead" id="services-desc" style="--c:9/13">
-        Most projects start with a website or store. Brand Sprint is for when there is no brand to build it on yet.
-      </p>
-      <figure class="ill-obj" style="--c:7/9"><img src="/assets/illustrations/services.webp" width="406" height="457" alt="Hand-drawn compass crossed with a weaving shuttle" loading="lazy" decoding="async"></figure>
     </div>
 
-    <ol class="index" id="index">
-      <li class="row" data-chip="0">
-        <span class="row-num" aria-hidden="true">01</span>
-        <div class="row-main">
-          <h3 class="row-name"><span class="row-shift">Websites and online stores</span></h3>
+    <div class="bento">
+      <article class="bz bz-big" data-rise>
+        <div class="bz-in">
+          <div class="bz-body">
+            <h3 class="h3">Websites and online stores</h3>
+            <p>Designed for your brand, not a theme. Mobile-first, speed checked on a phone, and a CMS your team can edit without a developer.</p>
+            <a class="more" href="/services/web-development.html">How we build websites and stores <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="bz-shot"><img src="/images/work/aljadad-site-m.jpg" width="820" height="512" alt="Al Jadad course platform website" loading="lazy" decoding="async"></div>
         </div>
-        <img class="row-thumb" src="/images/work/aljadad-site-m.jpg" width="820" height="512" alt="Al Jadad course platform website" loading="lazy" decoding="async">
-        <div class="row-side">
-          <p>Built to sell, in Arabic, English and more. Designed for your brand, not a theme, and built mobile-first.</p>
-          <ul class="incl" aria-label="Included in every website build">
-            <li>Meta Pixel, Google tag and conversion events, tested before launch</li>
-            <li>Speed checked on phone before launch</li>
-            <li>A CMS your team can edit without a developer</li>
-          </ul>
-          <a class="more" href="/services/web-development.html">How we build websites and stores <span aria-hidden="true">→</span></a>
-        </div>
-      </li>
-      <li class="row" data-chip="1">
-        <span class="row-num" aria-hidden="true">02</span>
-        <div class="row-main">
-          <h3 class="row-name"><span class="row-shift">Brand Sprint</span></h3>
-        </div>
-        <img class="row-thumb" src="/images/work/roselle-signage-m.jpg" width="820" height="612" alt="Roselle Loungewear logo mark on a wall" loading="lazy" decoding="async">
-        <div class="row-side">
-          <p>A complete brand identity in one fixed-scope sprint.</p>
-          <ul class="incl" aria-label="Included in a Brand Sprint">
-            <li>2 to 3 directions to choose from, then two rounds of revisions</li>
-            <li>Logo system, palette and type for Arabic and English</li>
-            <li>Guidelines and every file format your printers and developers need</li>
-          </ul>
-          <a class="more" href="/services/brand-identity.html">What a Brand Sprint includes <span aria-hidden="true">→</span></a>
-        </div>
-      </li>
-    </ol>
-  </div>
+      </article>
 
-  <div class="chip" id="chip" aria-hidden="true">
-    <img src="/images/work/aljadad-site-m.jpg" width="820" height="512" alt="" loading="lazy" decoding="async">
-    <img src="/images/work/roselle-signage-m.jpg" width="820" height="612" alt="" loading="lazy" decoding="async">
+      <article class="bz bz-track" data-rise style="--d:70ms">
+        <div class="bz-in">
+          <div class="bz-body">
+            <h3 class="h3">Tracking you can trust</h3>
+            <p>Meta Pixel, Google tag and conversion events set up and tested before launch. On Al Jadad we audited it, found a sale that could be counted twice, and fixed it.</p>
+            <ul class="evlog" aria-hidden="true">
+              <li><code>page_view</code><span class="ck"></span></li>
+              <li><code>add_to_cart</code><span class="ck"></span></li>
+              <li><code>purchase</code><span class="ck"></span></li>
+            </ul>
+            <a class="more" href="/portfolio/aljadad.html">See the Al Jadad build <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bz bz-brand" data-rise style="--d:140ms">
+        <div class="bz-in">
+          <div class="bz-body">
+            <h3 class="h3">Brand Sprint</h3>
+            <p>A complete identity in one fixed-scope sprint: 2 to 3 directions, two revision rounds, logo system, palette and type for Arabic and English.</p>
+            <a class="more" href="/services/brand-identity.html">What a Brand Sprint includes <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="bz-shot s"><img src="/images/work/roselle-signage-m.jpg" width="820" height="612" alt="Roselle Loungewear logo mark on a wall" loading="lazy" decoding="async"></div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
 <!-- ── WORK ── -->
 <section class="chapter dark" id="work" aria-labelledby="work-title">
   <div class="wrap">
-    <div class="rule"><span>No. 02</span><span id="work-label">Proof</span><span>2 clients</span></div>
+    <div class="rule"><span>No. 03</span><span id="work-label">Proof</span><span>2 clients</span></div>
     <div class="g chap-head">
       <h2 class="h2" id="work-title" data-reveal style="--c:1/10">
         <span class="ln"><span>Real work.</span></span>
@@ -341,7 +462,7 @@
 <!-- ── PROCESS ── -->
 <section class="chapter" id="process" aria-labelledby="process-title">
   <div class="wrap">
-    <div class="rule"><span>No. 03</span><span id="process-label">How we work</span><span>4 steps</span></div>
+    <div class="rule"><span>No. 04</span><span id="process-label">How we work</span><span>4 steps</span></div>
     <div class="g proc">
       <div class="proc-sticky" style="--c:1/6">
         <h2 class="h2" id="process-title" data-reveal>
@@ -394,7 +515,7 @@
 <!-- ── FAQ ── -->
 <section class="chapter faq" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
-    <div class="rule"><span>No. 04</span><span>Questions</span><span>5</span></div>
+    <div class="rule"><span>No. 05</span><span>Questions</span><span>6</span></div>
     <div class="g faq-g">
       <h2 class="h2" id="faq-title" data-reveal style="--c:1/6">
         <span class="ln"><span>Before you</span></span>
@@ -403,7 +524,7 @@
       <div class="faq-list" style="--c:7/13">
         <details>
           <summary>How much does a project cost?</summary>
-          <p>Projects start from 750 KD. You get one fixed price after a short call, based on the pages, the store and the languages you need.</p>
+          <p>Projects start from 750 KD (about US$2,450). You get one fixed price after a short call, based on the pages, the store and the languages you need.</p>
         </details>
         <details>
           <summary>Is there a monthly fee?</summary>
@@ -420,6 +541,10 @@
         <details>
           <summary>How will I know the site is selling?</summary>
           <p>Meta Pixel, Google tag and conversion events are set up and tested before launch, so you can see which orders and leads came from which ad or page.</p>
+        </details>
+        <details>
+          <summary>Do you work with businesses outside the Gulf?</summary>
+          <p>Yes. We work remotely in English or Arabic, and schedule calls in your time zone.</p>
         </details>
       </div>
     </div>
@@ -439,10 +564,10 @@
     </div>
     <div class="g slab-row">
       <p class="lead" id="contact-sub" style="--c:1/7">
-        Tell us what you want built and your budget. Six short questions. We reply within one working day.
+        Tell us what you want built and your budget. Six short questions, and you hear back from the founder within one working day.
       </p>
       <div style="--c:7/13" class="slab-act">
-        <a href="/start" class="btn btn-ink" id="contact-start">Start a project <span aria-hidden="true">→</span></a>
+        <a href="/start" class="btn-pill" id="contact-start"><span>Start a project</span><span class="btn-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
       </div>
       <p class="free" style="--c:7/13">Freelancer? <a href="/join">Send your portfolio and rate here.</a></p>
     </div>
