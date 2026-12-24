@@ -1,8 +1,8 @@
 # Kinetix
 
-> Kinetix is a small studio that builds websites and online stores that sell,
-> with tracking built in. We also build brand identities (Brand Sprint).
-> Projects from 750 KD, fixed quote after a short call.
+> Kinetix is a studio that builds websites, custom software and AI automation
+> systems for businesses, plus brand identities (Brand Sprint). One fixed price,
+> quoted once after a short call, founder on every call. Projects from 750 KD.
 
 - **Website:** https://www.kinetixkw.com
 - **Based in:** Salmiya, Kuwait. Works remotely with clients in other markets.
@@ -12,20 +12,24 @@
 
 ## What we build
 - [Website and online store development](https://www.kinetixkw.com/services/web-development.html): Websites and online stores built to sell, in Arabic, English and more, with tracking from day one.
+- AI systems and automations: Systems that take repetitive work off a team, such as a daily check of site sales against ad spend, lead and order routing, and internal team assistants on Telegram. For Al Jadad we check site sales against Meta ad spend and cost per sale every day and run a Telegram assistant for their team; for Shahrayar we do a weekly sales and ad review. Our own departments also run on AI agents.
+- Custom software and apps: Web apps, portals, dashboards and internal tools built around how a business works. We are building a course portal and app for Al Jadad (in progress).
+- Tracking you can trust: Meta Pixel, Google tag and server-side conversion events, tested before launch.
 - [Brand Sprint](https://www.kinetixkw.com/services/brand-identity.html): A fixed-scope brand identity: logo system, palette, type and guidelines.
 
 ## What we do not offer
-- Mobile apps, AI systems, chatbots, WhatsApp agents, social media management, ad management or content retainers.
+- AI employees, AI receptionists or chatbots as a product, social media management, ad management, content retainers or monthly fees.
+- App store publishing is not promised unless agreed in the quote.
 
 ## Proof
-- [Al Jadad course platform](https://www.kinetixkw.com/portfolio/aljadad.html): An Arabic-first online course platform that takes paid orders, with Meta Pixel, Tag Manager and server-side event tracking.
+- [Al Jadad course platform](https://www.kinetixkw.com/portfolio/aljadad.html): An Arabic-first online course platform that takes paid orders, with Meta Pixel, Tag Manager and server-side event tracking, plus a daily check of site sales against Meta ad spend and cost per sale, and a Telegram assistant for the team.
 - [Roselle Loungewear](https://www.kinetixkw.com/portfolio/roselle.html): A bilingual brand identity, packaging and retail concepts for a loungewear label.
 
 ## Guides
 - [How much does a website cost in Kuwait? (2026 price guide)](https://www.kinetixkw.com/articles/website-cost-kuwait.html): What drives the price of a website or store, and what to ask for.
 - [Website development: what makes a site actually sell](https://www.kinetixkw.com/articles/web-design-kuwait-that-converts.html): Design, speed and tracking choices that affect sales.
 - [Brand identity: what it really includes](https://www.kinetixkw.com/articles/brand-identity-kuwait.html): The parts of a real brand identity.
-- [n8n vs agentic AI](https://www.kinetixkw.com/articles/n8n-vs-agentic-ai.html): An explainer on two automation approaches. Informational only, not a service we sell.
+- [n8n vs agentic AI](https://www.kinetixkw.com/articles/n8n-vs-agentic-ai.html): An explainer on two automation approaches.
 
 ## More
 - [Portfolio](https://www.kinetixkw.com/portfolio/)
