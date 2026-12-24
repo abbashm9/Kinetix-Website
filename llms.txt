@@ -12,7 +12,7 @@
 
 ## What we build
 - [Website and online store development](https://www.kinetixkw.com/services/web-development.html): Websites and online stores built to sell, in Arabic, English and more, with tracking from day one.
-- AI systems and automations: Systems that take repetitive work off a team, such as a daily check of site sales against ad spend, lead and order routing, and internal team assistants on Telegram. For Al Jadad we check site sales against Meta ad spend and cost per sale every day and run a Telegram assistant for their team; for Shahrayar we do a weekly sales and ad review. Our own departments also run on AI agents.
+- AI systems and automations: Systems that take repetitive work off a team, such as a check of site sales against ad spend, lead and order routing, and internal team assistants on Telegram. For Al Jadad we built a check of site sales against Meta ad spend and cost per sale and run a Telegram assistant for their team; for Shahrayar we do a weekly sales and ad review. Our own departments also run on AI agents.
 - Custom software and apps: Web apps, portals, dashboards and internal tools built around how a business works. We are building a course portal and app for Al Jadad (in progress).
 - Tracking you can trust: Meta Pixel, Google tag and server-side conversion events, tested before launch.
 - [Brand Sprint](https://www.kinetixkw.com/services/brand-identity.html): A fixed-scope brand identity: logo system, palette, type and guidelines.
@@ -22,7 +22,7 @@
 - App store publishing is not promised unless agreed in the quote.
 
 ## Proof
-- [Al Jadad course platform](https://www.kinetixkw.com/portfolio/aljadad.html): An Arabic-first online course platform that takes paid orders, with Meta Pixel, Tag Manager and server-side event tracking, plus a daily check of site sales against Meta ad spend and cost per sale, and a Telegram assistant for the team.
+- [Al Jadad course platform](https://www.kinetixkw.com/portfolio/aljadad.html): An Arabic-first online course platform that takes paid orders, with Meta Pixel, Tag Manager and server-side event tracking, plus a check of site sales against Meta ad spend and cost per sale, and a Telegram assistant for the team.
 - [Roselle Loungewear](https://www.kinetixkw.com/portfolio/roselle.html): A bilingual brand identity, packaging and retail concepts for a loungewear label.
 
 ## Guides
