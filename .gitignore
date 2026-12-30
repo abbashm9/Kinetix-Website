@@ -7,3 +7,7 @@ readpdf.mjs
 .env
 google-service-account.json
 ar-demo/models/*.bak
+
+# local backups and review screenshots (never deploy)
+*.bak-*
+after/
