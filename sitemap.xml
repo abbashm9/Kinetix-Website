@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.kinetixkw.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://www.kinetixkw.com/start</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/start"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/start"/>
@@ -34,62 +34,74 @@
   </url>
   <url>
     <loc>https://www.kinetixkw.com/services/web-development.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/web-development.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/web-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/web-development.html"/>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/services/brand-identity.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/brand-identity.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/brand-identity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/brand-identity.html"/>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/about.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/about.html"/>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/portfolio/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/portfolio/"/>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/portfolio/aljadad.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/portfolio/roselle.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/articles/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/articles/website-cost-kuwait.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/articles/web-design-kuwait-that-converts.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/articles/n8n-vs-agentic-ai.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/articles/brand-identity-kuwait.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kinetixkw.com/join</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/join"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/join"/>
@@ -102,5 +114,69 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/join"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/join"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/join"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/ar/about.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/ar/services/web-development.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/web-development.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/web-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/web-development.html"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/ar/services/brand-identity.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/brand-identity.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/brand-identity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/brand-identity.html"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/ar/portfolio/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/services/ai-automation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/ai-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/ai-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/ai-automation.html"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/ar/services/ai-automation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/ai-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/ai-automation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/ai-automation.html"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/services/custom-software.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/custom-software.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/custom-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/custom-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.kinetixkw.com/ar/services/custom-software.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kinetixkw.com/services/custom-software.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.kinetixkw.com/ar/services/custom-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kinetixkw.com/services/custom-software.html"/>
   </url>
 </urlset>

@@ -11,9 +11,9 @@
 - **Instagram:** @kinetixkw
 
 ## What we build
-- [Website and online store development](https://www.kinetixkw.com/services/web-development.html): Websites and online stores built to sell, in Arabic, English and more, with tracking from day one.
-- AI systems and automations: Systems that take repetitive work off a team, such as a check of site sales against ad spend, lead and order routing, and internal team assistants on Telegram. For Al Jadad we built a check of site sales against Meta ad spend and cost per sale and run a Telegram assistant for their team; for Shahrayar we do a weekly sales and ad review. Our own departments also run on AI agents.
-- Custom software and apps: Web apps, portals, dashboards and internal tools built around how a business works. We are building a course portal and app for Al Jadad (in progress).
+- [Website and online store development](https://www.kinetixkw.com/services/web-development.html): Websites and online stores built to take orders, bookings and enquiries, in Arabic, English and more, with tracking from day one.
+- [AI automation](https://www.kinetixkw.com/services/ai-automation.html): Automation we have built and run: Telegram bots and assistants, weekly sales and ad reports, Instagram keyword replies, booking and checkout flows, and content preparation. No AI employees; specific automations for specific tasks.
+- [Custom software](https://www.kinetixkw.com/services/custom-software.html): Client portals, dashboards, internal tools and course platforms, web-based, in Arabic and English. A course portal and app for a client is in progress.
 - Tracking you can trust: Meta Pixel, Google tag and server-side conversion events, tested before launch.
 - [Brand Sprint](https://www.kinetixkw.com/services/brand-identity.html): A fixed-scope brand identity: logo system, palette, type and guidelines.
 
@@ -31,7 +31,17 @@
 - [Brand identity: what it really includes](https://www.kinetixkw.com/articles/brand-identity-kuwait.html): The parts of a real brand identity.
 - [n8n vs agentic AI](https://www.kinetixkw.com/articles/n8n-vs-agentic-ai.html): An explainer on two automation approaches.
 
+## Arabic pages
+- [الصفحة الرئيسية](https://www.kinetixkw.com/ar/)
+- [عن Kinetix](https://www.kinetixkw.com/ar/about.html)
+- [تصميم وبرمجة المواقع والمتاجر الإلكترونية](https://www.kinetixkw.com/ar/services/web-development.html)
+- [أتمتة بالذكاء الاصطناعي](https://www.kinetixkw.com/ar/services/ai-automation.html)
+- [برمجيات مخصصة](https://www.kinetixkw.com/ar/services/custom-software.html)
+- [Brand Sprint: هوية تجارية](https://www.kinetixkw.com/ar/services/brand-identity.html)
+- [أعمالنا](https://www.kinetixkw.com/ar/portfolio/)
+
 ## More
+- [Home](https://www.kinetixkw.com/)
 - [Portfolio](https://www.kinetixkw.com/portfolio/)
 - [All articles](https://www.kinetixkw.com/articles/)
 - [About](https://www.kinetixkw.com/about.html)
