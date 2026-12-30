@@ -220,3 +220,15 @@ button.btn[disabled]{opacity:.6;cursor:progress}
 .related-card:hover .related-title{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:2px}
 
 @media(prefers-reduced-motion:reduce){.glist a,.site-card,.choice span,.filter-btn{transition:none!important}}
+
+/* faq (copied from home.css) */
+.faq{padding-top:clamp(56px,7vw,100px)}
+.faq-g{row-gap:32px;align-items:start}
+.faq-list{border-top:1px solid var(--hair)}
+.faq-list details{border-bottom:1px solid var(--hair)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:16px 0;font-weight:700;font-size:clamp(19px,1.6vw,24px);letter-spacing:-.02em;line-height:1.25}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-weight:400;font-size:28px;line-height:1;flex:none;transition:transform .2s var(--ease)}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{color:var(--muted);max-width:34em;padding:0 0 22px}
+@media(prefers-reduced-motion:reduce){.faq-list summary::after{transition:none}}
