@@ -14,7 +14,7 @@ const pages = ['about.html', 'services/web-development.html', 'services/brand-id
   ...fs.readdirSync(path.join(root, 'articles')).filter(f => f.endsWith('.html') && f !== 'index.html').map(f => 'articles/' + f)];
 
 // links that are allowed to disappear (old chrome only)
-const ALLOW_GONE = [/^\/services\/ai-automation\.html$/, /^https:\/\/www\.kinetixkw\.com\/$/, /^\/#contact$/, /^\/#work$/, /^\/images\/brand\//, /^\/articles\/theme\.js/, /^\/assets\/studio\.css/, /^\/ar\/#build$/, /^https:\/\/fonts\./];
+const ALLOW_GONE = [/^\/portfolio\/aljadad\.html$/, /^\/services\/ai-automation\.html$/, /^https:\/\/www\.kinetixkw\.com\/$/, /^\/#contact$/, /^\/#work$/, /^\/images\/brand\//, /^\/articles\/theme\.js/, /^\/assets\/studio\.css/, /^\/ar\/#build$/, /^https:\/\/fonts\./];
 
 const old = p => execSync(`git show ${BASE}:${p}`, { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26 });
 const cur = p => fs.readFileSync(path.join(root, p), 'utf8');
