@@ -72,16 +72,6 @@
       "permanent": true
     },
     {
-      "source": "/services/ai-automation.html",
-      "destination": "/services/web-development.html",
-      "permanent": true
-    },
-    {
-      "source": "/services/ai-automation",
-      "destination": "/services/web-development.html",
-      "permanent": true
-    },
-    {
       "source": "/articles/ai-automation-kuwait-business.html",
       "destination": "/articles/web-design-kuwait-that-converts.html",
       "permanent": true
@@ -214,6 +204,16 @@
     {
       "source": "/services/",
       "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-automation",
+      "destination": "/services/ai-automation.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/custom-software",
+      "destination": "/services/custom-software.html",
       "permanent": true
     }
   ],
